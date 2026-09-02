@@ -2,6 +2,10 @@
 (function () {
   "use strict";
 
+  // Tells the inline head-script guard that this file loaded, so it leaves the
+  // `js` class in place and the reveal animations stay enabled.
+  window.__kdReady = true;
+
   // Mobile navigation toggle
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".site-nav");

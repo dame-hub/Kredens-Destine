@@ -690,12 +690,16 @@ h3 { font-size: 1.25rem; }
    Reveal on scroll
    -------------------------------------------------------------------------- */
 
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
-.reveal.visible { opacity: 1; transform: none; }
+/* Content is visible by default. The hidden-then-reveal state is scoped to the
+   `js` class, which a small inline script in each page adds and removes again
+   if js/main.js never confirms it loaded. Without working JavaScript the site
+   renders fully — nothing important is ever hidden behind an animation. */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.js .reveal.visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn:hover, .card:hover, .pp-card:hover { transform: none; }
 }
 

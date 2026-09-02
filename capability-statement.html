@@ -4,12 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Capability Statement | Kredens Destine</title>
-  <meta name="description" content="Kredens Destine capability statement — SDVOSB prime government contractor. Core competencies, differentiators, past performance, certifications, NAICS codes, and company data.">
+  <meta name="description" content="Kredens Destine LLC capability statement — veteran-led multidisciplinary consulting and contracting firm providing behavioral health staffing, consulting and program support, and facility services. Core competencies, differentiators, NAICS codes, and company information.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Enable reveal animations only while JS is working. If js/main.js never
+       loads, the class is removed again so all content stays visible. */
+    document.documentElement.className += " js";
+    setTimeout(function () {
+      if (!window.__kdReady) {
+        document.documentElement.className =
+          document.documentElement.className.replace(/\bjs\b/, "");
+      }
+    }, 2500);
+  </script>
   <style>
     /* ------------------------------------------------------------------
        Capability statement — screen presentation of a print document
@@ -98,8 +109,10 @@
     /* ------------------------------------------------------------------
        Print: emit a clean one-page document
        ------------------------------------------------------------------ */
-    @page { size: letter portrait; margin: 0.45in; }
+    @page { size: letter portrait; margin: 0.35in; }
 
+    /* Tuned so the whole statement lands on a single letter page. If you add
+       content, re-check the page count before distributing. */
     @media print {
       .topbar, .site-header, .cs-toolbar, .site-footer, .skip-link { display: none !important; }
       body { background: var(--white); }
@@ -108,20 +121,31 @@
         box-shadow: none;
         max-width: none;
         margin: 0;
-        padding: 0;
-        border-top: 5px solid var(--gold-500);
-        padding-top: 0.2in;
-        font-size: 8.6pt;
-        line-height: 1.34;
+        padding: 0.12in 0 0;
+        border-top: 4px solid var(--gold-500);
+        font-size: 7.4pt;
+        line-height: 1.24;
       }
-      .cs-head h1 { font-size: 20pt; }
-      .cs-head .brand-mark { width: 52px; height: 52px; }
-      .cs-block h2 { font-size: 8pt; padding: 0.2rem 0.45rem; }
-      .cs-block h3 { font-size: 8.6pt; }
-      .cs-data, .cs-naics, .cs-contact { font-size: 8pt; }
-      .cs-foot { font-size: 7pt; }
+      .cs-head { padding-bottom: 0.35rem; margin-bottom: 0.5rem; gap: 0.6rem; }
+      .cs-head h1 { font-size: 17pt; }
+      .cs-head .brand-mark { width: 42px; height: 42px; font-size: 1rem; border-width: 2px; }
+      .cs-head .cs-sub { font-size: 7pt; }
+      .cs-head .cs-certs { font-size: 7pt; margin-top: 0.15rem; }
+      .cs-cols { gap: 0.85rem; }
+      .cs-block { margin-bottom: 0.5rem; }
+      .cs-block h2 { font-size: 7pt; padding: 0.14rem 0.4rem; margin-bottom: 0.3rem; letter-spacing: 0.1em; }
+      .cs-block h3 { font-size: 7.4pt; }
+      .cs-block p { margin-bottom: 0.25rem; }
+      .cs-block ul { margin-bottom: 0.28rem; }
+      .cs-block li { margin-bottom: 0.04rem; padding-left: 0.7rem; }
+      .cs-comp { margin-bottom: 0.34rem; }
+      .cs-comp .cs-status { font-size: 6.2pt; }
+      .cs-data, .cs-naics, .cs-contact { font-size: 7pt; }
+      .cs-data th, .cs-data td { padding: 0.1rem 0; }
+      .cs-contact { padding: 0.35rem 0.5rem; }
+      .cs-foot { font-size: 6.2pt; margin-top: 0.4rem; padding-top: 0.3rem; }
       a { color: var(--ink-900); text-decoration: none; }
-      .reveal { opacity: 1; transform: none; }
+      .reveal, .js .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -177,9 +201,9 @@
       <div class="cs-head">
         <span class="brand-mark">KD</span>
         <div>
-          <h1>Kredens Destine</h1>
-          <span class="cs-sub">Multidisciplinary Prime Government Contractor</span>
-          <div class="cs-certs">SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE &amp; CSB &middot; SAM.gov &middot; eVA &middot; eMMA</div>
+          <h1>Kredens Destine LLC</h1>
+          <span class="cs-sub">Multidisciplinary Consulting &amp; Contracting Firm</span>
+          <div class="cs-certs">Veteran-Led &middot; Behavioral Health &amp; Human Services &middot; Consulting &amp; Program Support &middot; Facility Services</div>
         </div>
       </div>
 
@@ -188,43 +212,45 @@
         <!-- Left column -->
         <div>
           <section class="cs-block">
+            <h2>Company Description</h2>
+            <p>Kredens Destine LLC is a multidisciplinary consulting and contracting firm providing program management, administrative support, behavioral health staffing, and facility services to federal, state, and local agencies. We specialize in delivering mission-ready personnel, operational support solutions, and high-quality service delivery across multiple sectors, including counseling services, professional consulting, janitorial support, and community-based programs.</p>
+            <p>Our company is veteran-led and performance-driven, with a strong emphasis on compliance, documentation, and reliability. Kredens Destine LLC supports agencies with scalable staffing, rapid deployment capability, and a commitment to excellence, integrity, and efficient service delivery.</p>
+          </section>
+
+          <section class="cs-block">
             <h2>Core Competencies</h2>
 
             <div class="cs-comp">
-              <h3>Janitorial &amp; Facility Support Services <span class="cs-status">— Core Service Line</span></h3>
+              <h3>Behavioral Health &amp; Human Services</h3>
               <ul>
-                <li>Daily custodial operations for government offices and public-facing customer service centers</li>
-                <li>Controlled and restricted-access environment cleaning</li>
-                <li>Floor care programs &mdash; stripping, sealing, waxing, burnishing, carpet extraction</li>
-                <li>Restroom sanitation and disinfection; periodic and detail services on scheduled cycles</li>
-                <li>Consumable supply management, waste removal, and recycling support</li>
+                <li>Counseling &amp; therapy staffing</li>
+                <li>Trauma-informed care</li>
+                <li>Crisis intervention support</li>
+                <li>Case management assistance</li>
+                <li>Youth, adult, &amp; family services</li>
+                <li>Clinical documentation &amp; reporting</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Transportation Services <span class="cs-status">— Growing Capability</span></h3>
+              <h3>Consulting &amp; Program Support</h3>
               <ul>
-                <li>Non-emergency client and passenger transportation</li>
-                <li>Scheduled routes and appointment-based transport with screened, trained drivers</li>
-                <li>Preventive vehicle maintenance, trip documentation, and manifest reporting</li>
+                <li>Program management &amp; oversight</li>
+                <li>Administrative &amp; operational support</li>
+                <li>Policy implementation support</li>
+                <li>Training &amp; workforce development</li>
+                <li>Compliance &amp; audit readiness</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Professional &amp; Accounting Support <span class="cs-status">— Growing Capability</span></h3>
+              <h3>Facility &amp; Operational Services</h3>
               <ul>
-                <li>CPA-led accounting, budget development, and cost analysis</li>
-                <li>Audit readiness, internal controls review, and compliance reporting</li>
-                <li>Administrative and program support services</li>
-              </ul>
-            </div>
-
-            <div class="cs-comp">
-              <h3>Construction &amp; Facility Maintenance <span class="cs-status">— Division in Development</span></h3>
-              <ul>
-                <li>Preventive and corrective facility maintenance; work order response</li>
-                <li>Minor construction, repair, alteration, and interior finishes</li>
-                <li>Grounds maintenance and seasonal services</li>
+                <li>Janitorial &amp; custodial services</li>
+                <li>Sanitization &amp; disinfection</li>
+                <li>Light maintenance support</li>
+                <li>Building service staffing</li>
+                <li>Quality assurance &amp; site inspections</li>
               </ul>
             </div>
           </section>
@@ -232,98 +258,69 @@
           <section class="cs-block">
             <h2>Differentiators</h2>
             <ul>
-              <li><strong>Verifiable past performance.</strong> Active prime janitorial contracts at three Virginia state agency facilities &mdash; references available.</li>
-              <li><strong>Leadership from federal law enforcement.</strong> Workforce screening, supervision, access-controlled facility procedures, and documentation discipline built in.</li>
-              <li><strong>Licensed CPA on the management team.</strong> CFO-level financial controls, accurate invoicing, and audit-ready cost records.</li>
-              <li><strong>Multi-jurisdiction certification.</strong> SDVOSB federally, SWaM in Virginia, VSBE and CSB in Maryland &mdash; one vendor, multiple set-aside pathways.</li>
-              <li><strong>Documented quality control.</strong> Written QC plan per site, scheduled inspections, corrective action tracked to closure.</li>
-              <li><strong>Honest capability claims.</strong> We state clearly which divisions are established and which are still being built. No surprises after award.</li>
+              <li>Veteran-led leadership with over 15 years of federal service experience.</li>
+              <li>Rapid-deployment staffing model for clinicians and support personnel.</li>
+              <li>Multiservice capability enabling a single vendor solution.</li>
+              <li>Strong compliance, documentation accuracy, and operational discipline.</li>
+              <li>Active pursuit of additional certifications including SDVOSB (VetCert), MBE, and SBE.</li>
             </ul>
-          </section>
-
-          <section class="cs-block">
-            <h2>Past Performance</h2>
-            <ul>
-              <li><strong>Virginia Dept. of Motor Vehicles &mdash; Rocky Mount CSC.</strong> Janitorial and facility support for a public-facing customer service center. Prime contractor.</li>
-              <li><strong>Virginia Dept. of Motor Vehicles &mdash; Jonesville CSC.</strong> Janitorial and facility support at a rural customer service center. Prime contractor.</li>
-              <li><strong>Virginia Dept. of Wildlife Resources &mdash; Verona Office.</strong> Facility cleaning and support services for agency office and operations space. Prime contractor.</li>
-            </ul>
-            <p style="font-size:8.5pt; color:var(--ink-400);">Contract numbers, periods of performance, and contracting officer references furnished to government evaluators on request.</p>
           </section>
         </div>
 
         <!-- Right column -->
         <div>
           <section class="cs-block">
-            <h2>Company Data</h2>
+            <h2>Company Information</h2>
             <table class="cs-data">
               <tbody>
-                <tr><th>Legal Name</th><td>Kredens Destine</td></tr>
-                <!-- Replace the placeholders below before distributing this statement -->
-                <tr><th>UEI</th><td><span class="tbd">Add UEI</span></td></tr>
-                <tr><th>CAGE Code</th><td><span class="tbd">Add CAGE</span></td></tr>
-                <tr><th>Business Size</th><td>Small Business</td></tr>
-                <tr><th>Socioeconomic</th><td>SDVOSB</td></tr>
-                <tr><th>SAM.gov</th><td>Active registration</td></tr>
-                <tr><th>eVA (Virginia)</th><td>Registered vendor</td></tr>
-                <tr><th>eMMA (Maryland)</th><td>Registered vendor</td></tr>
-                <tr><th>Contract Types</th><td>FFP, IDIQ, BPA, Task/Purchase Order, T&amp;M</td></tr>
-                <tr><th>Geographic Area</th><td>Virginia &amp; Maryland; CONUS by requirement</td></tr>
+                <tr><th>Legal Name</th><td>Kredens Destine LLC</td></tr>
+                <tr><th>Address</th><td>10585 Starfire Lane<br>Waldorf, MD 20603</td></tr>
+                <tr><th>UEI</th><td>Pending IRS / SAM.gov completion</td></tr>
+                <tr><th>CAGE Code</th><td>Assigned upon SAM.gov activation</td></tr>
+                <!-- Replace the three placeholders below once these are available -->
+                <tr><th>Website</th><td><span class="tbd">Add website</span></td></tr>
+                <tr><th>Phone</th><td><span class="tbd">Add phone</span></td></tr>
+                <tr><th>Email</th><td><span class="tbd">Add email</span></td></tr>
               </tbody>
             </table>
           </section>
 
           <section class="cs-block">
-            <h2>Certifications</h2>
+            <h2>Certifications in Progress</h2>
             <ul>
-              <li><strong>SDVOSB</strong> &mdash; Service-Disabled Veteran-Owned Small Business (federal)</li>
-              <li><strong>SWaM</strong> &mdash; Small, Women-owned &amp; Minority-owned Business (Virginia SBSD)</li>
-              <li><strong>VSBE</strong> &mdash; Veteran-Owned Small Business Enterprise (Maryland)</li>
-              <li><strong>CSB</strong> &mdash; Certified Small Business (Maryland)</li>
+              <li><strong>SDVOSB</strong> &mdash; Service-Disabled Veteran-Owned Small Business (VetCert)</li>
+              <li><strong>MBE</strong> &mdash; Minority Business Enterprise</li>
+              <li><strong>SBE</strong> &mdash; Small Business Enterprise</li>
             </ul>
+            <p style="font-size:8.5pt; color:var(--ink-400);">Certifications are in active pursuit. Status confirmed on request.</p>
           </section>
 
           <section class="cs-block">
             <h2>NAICS Codes</h2>
             <div class="cs-naics">
-              <p><span>561720</span> Janitorial Services <em>(primary)</em><br>
-                 <span>561740</span> Carpet &amp; Upholstery Cleaning<br>
-                 <span>561790</span> Other Services to Buildings &amp; Dwellings<br>
-                 <span>561210</span> Facilities Support Services<br>
-                 <span>485991</span> Special Needs Transportation<br>
-                 <span>485999</span> Other Transit &amp; Ground Passenger Transp.<br>
-                 <span>485320</span> Limousine Service<br>
-                 <span>488999</span> Other Support Activities for Transportation<br>
-                 <span>541211</span> Offices of Certified Public Accountants<br>
-                 <span>541219</span> Other Accounting Services<br>
-                 <span>541611</span> Admin. &amp; General Management Consulting<br>
-                 <span>561110</span> Office Administrative Services<br>
-                 <span>561730</span> Landscaping Services<br>
-                 <span>238990</span> All Other Specialty Trade Contractors<br>
-                 <span>236220</span> Commercial &amp; Institutional Building Constr.</p>
+              <p><span>624190</span> Other Individual and Family Services<br>
+                 <span>621330</span> Offices of Mental Health Practitioners<br>
+                 <span>541611</span> Administrative Management Consulting<br>
+                 <span>541612</span> HR Consulting / Staffing<br>
+                 <span>541618</span> Other Consulting Services<br>
+                 <span>561720</span> Janitorial Services<br>
+                 <span>561311</span> Employment Placement &amp; Staffing Services<br>
+                 <span>561110</span> Office Administrative Services</p>
             </div>
           </section>
 
           <section class="cs-block">
-            <h2>Contact</h2>
-            <div class="cs-contact">
-              <!-- Replace the placeholders below with the procurement POC's real details -->
-              <p><strong>Procurement Point of Contact</strong><br>
-                 <span class="tbd">Add name &amp; title</span></p>
-              <p style="margin-top:0.35rem;">
-                 Phone: <span class="tbd">Add phone</span><br>
-                 Email: <span class="tbd">Add email</span><br>
-                 Web: <span class="tbd">Add website</span>
-              </p>
-            </div>
+            <h2>Past Performance / Relevant Experience</h2>
+            <p>Kredens Destine LLC is an emerging small business; however, its leadership brings more than 15 years of federal service experience in crisis response, operational oversight, and multidisciplinary team management.</p>
+            <p>Key strengths include policy enforcement, trauma-informed approaches, strong documentation skills, compliance awareness, and diverse support service knowledge applicable to federal, state, and local contracting environments.</p>
           </section>
         </div>
 
       </div>
 
       <div class="cs-foot">
-        <span>Kredens Destine &mdash; Multidisciplinary Prime Government Contractor</span>
-        <span>SDVOSB &middot; VA SWaM &middot; MD VSBE &amp; CSB</span>
+        <span>Kredens Destine LLC &mdash; Multidisciplinary Consulting &amp; Contracting Firm</span>
+        <span>Waldorf, Maryland &middot; Veteran-Led</span>
       </div>
 
     </div>

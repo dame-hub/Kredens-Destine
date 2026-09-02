@@ -10,6 +10,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Enable reveal animations only while JS is working. If js/main.js never
+       loads, the class is removed again so all content stays visible. */
+    document.documentElement.className += " js";
+    setTimeout(function () {
+      if (!window.__kdReady) {
+        document.documentElement.className =
+          document.documentElement.className.replace(/\bjs\b/, "");
+      }
+    }, 2500);
+  </script>
 </head>
 <body>
 
@@ -60,7 +71,7 @@
     <!-- Legend -->
     <section class="section" style="padding-bottom: 0;">
       <div class="container">
-        <div class="card-grid reveal" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="card-grid reveal">
           <div class="value-card">
             <h3><span class="dot"></span>Core Service Line</h3>
             <p>Established capability with active government contract performance and documented past performance references.</p>
