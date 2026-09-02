@@ -1,7 +1,8 @@
 # Kredens Destine — Website
 
-Static marketing and procurement site for **Kredens Destine**, a service-disabled
-veteran-owned (SDVOSB) multidisciplinary prime government contractor.
+Static marketing and procurement site for **Kredens Destine LLC**, a
+service-disabled veteran-owned (SDVOSB) multidisciplinary prime government
+contractor based in Waldorf, Maryland.
 
 No build step, no dependencies, no server-side code. Open `index.html` in a browser,
 or deploy the folder to any static host.
@@ -10,9 +11,9 @@ or deploy the folder to any static host.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — positioning, four service divisions, past performance preview, certifications, leadership |
+| `index.html` | Home — positioning, five service divisions, past performance preview, certifications, leadership |
 | `about.html` | Company story, mission and vision, leadership, quality/risk/workforce systems, core values |
-| `capabilities.html` | Full scope detail for each of the four divisions, with honest capability status labels |
+| `capabilities.html` | Full scope detail for each of the five divisions, with honest capability status labels |
 | `past-performance.html` | Awarded and performed contracts only (VA DMV Rocky Mount, VA DMV Jonesville, VA DWR Verona) |
 | `contracting.html` | Company data, certifications, NAICS codes and service categories, ways to engage |
 | `capability-statement.html` | Printable one-page capability statement (Print / Save as PDF button) |
@@ -28,7 +29,8 @@ Placeholders that must be replaced are marked in the HTML with a dashed gold
 project for `class="tbd"` to find every one.
 
 1. **UEI and CAGE code** — `contracting.html` (Company Data table) and
-   `capability-statement.html` (Company Data table).
+   `capability-statement.html` (Company Information table). These are the only
+   two hard blockers; everything else on the site is filled in.
 2. **Procurement point of contact** — name, title, direct phone, and email in
    `contact.html`, `contracting.html`, and `capability-statement.html`.
 3. **Email address** — the site currently uses `info@kredensdestine.com` in three
@@ -45,7 +47,8 @@ so the text renders as normal content.
 The site deliberately distinguishes what is proven from what is being built:
 
 - **Core Service Line** — active contract performance with references (janitorial & facility support)
-- **Growing Capability** — operational today, being expanded (transportation; professional & accounting)
+- **Growing Capability** — operational today, being expanded (behavioral health & human services;
+  transportation; professional & accounting)
 - **Division in Development** — licensing and capacity still being completed (construction & facility maintenance)
 
 Laboratory cleaning is listed under janitorial as *in development* and should only be
@@ -58,7 +61,8 @@ Copy it, fill it in, and remove the comment markers — **only after a contract 
 officially awarded**. Pending awards (Lorton, Calvert, and any others under
 evaluation) intentionally do not appear anywhere on the site.
 
-The same rule applies to the past performance preview cards on `index.html`.
+The same rule applies to the past performance preview cards on `index.html`
+and the Past Performance block in `capability-statement.html`.
 
 ## Capability statement PDF
 
@@ -78,3 +82,13 @@ included `.nojekyll` file prevents Jekyll from interfering with asset paths.
 Modern evergreen browsers. The layout degrades gracefully: scroll reveal
 animations fall back to always-visible content without `IntersectionObserver`,
 and `prefers-reduced-motion` is respected.
+
+## Source of truth for the capability statement
+
+`capability-statement.html` is derived from the company's Word capability
+statement, updated to reflect current status: certifications active (SDVOSB,
+Virginia SWaM, Maryland VSBE and CSB), SAM.gov/eVA/eMMA registered, and the
+three awarded Virginia contracts listed under past performance.
+
+If the Word document is revised, update this page to match so the two never
+disagree — a contracting officer comparing them will notice.
