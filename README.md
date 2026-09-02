@@ -1,0 +1,80 @@
+# Kredens Destine — Website
+
+Static marketing and procurement site for **Kredens Destine**, a service-disabled
+veteran-owned (SDVOSB) multidisciplinary prime government contractor.
+
+No build step, no dependencies, no server-side code. Open `index.html` in a browser,
+or deploy the folder to any static host.
+
+## Pages
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Home — positioning, four service divisions, past performance preview, certifications, leadership |
+| `about.html` | Company story, mission and vision, leadership, quality/risk/workforce systems, core values |
+| `capabilities.html` | Full scope detail for each of the four divisions, with honest capability status labels |
+| `past-performance.html` | Awarded and performed contracts only (VA DMV Rocky Mount, VA DMV Jonesville, VA DWR Verona) |
+| `contracting.html` | Company data, certifications, NAICS codes and service categories, ways to engage |
+| `capability-statement.html` | Printable one-page capability statement (Print / Save as PDF button) |
+| `contact.html` | Procurement contact details and inquiry form |
+| `css/styles.css` | All styling |
+| `js/main.js` | Mobile nav, active-link highlighting, scroll reveals, contact form handoff |
+| `assets/favicon.svg` | Browser tab icon |
+
+## Before you publish — required edits
+
+Placeholders that must be replaced are marked in the HTML with a dashed gold
+`Add ...` chip (CSS class `.tbd`) so they cannot ship unnoticed. Search the
+project for `class="tbd"` to find every one.
+
+1. **UEI and CAGE code** — `contracting.html` (Company Data table) and
+   `capability-statement.html` (Company Data table).
+2. **Procurement point of contact** — name, title, direct phone, and email in
+   `contact.html`, `contracting.html`, and `capability-statement.html`.
+3. **Email address** — the site currently uses `info@kredensdestine.com` in three
+   places per page. Replace it everywhere, including:
+   - the `data-recipient` attribute on the form in `contact.html`
+   - the visible `mailto:` links in `contact.html`
+4. **Website URL** — in the capability statement contact block.
+
+Once real values are in place, delete the surrounding `<span class="tbd">` wrapper
+so the text renders as normal content.
+
+## Capability status labels
+
+The site deliberately distinguishes what is proven from what is being built:
+
+- **Core Service Line** — active contract performance with references (janitorial & facility support)
+- **Growing Capability** — operational today, being expanded (transportation; professional & accounting)
+- **Division in Development** — licensing and capacity still being completed (construction & facility maintenance)
+
+Laboratory cleaning is listed under janitorial as *in development* and should only be
+moved into performed scope once it has actually been performed.
+
+## Adding new past performance
+
+`past-performance.html` contains a commented-out `<article class="pp-card">` template.
+Copy it, fill it in, and remove the comment markers — **only after a contract is
+officially awarded**. Pending awards (Lorton, Calvert, and any others under
+evaluation) intentionally do not appear anywhere on the site.
+
+The same rule applies to the past performance preview cards on `index.html`.
+
+## Capability statement PDF
+
+`capability-statement.html` is styled for both screen and print. The
+**Print / Save as PDF** button opens the browser print dialog; choosing
+"Save as PDF" produces a clean one-page letter-size document with the site
+chrome removed. Regenerate it after updating UEI, CAGE, or contact details.
+
+## Deploying
+
+Any static host works — GitHub Pages, Netlify, Cloudflare Pages, S3, or standard
+web hosting. For GitHub Pages, enable Pages on the branch and root folder; the
+included `.nojekyll` file prevents Jekyll from interfering with asset paths.
+
+## Browser support
+
+Modern evergreen browsers. The layout degrades gracefully: scroll reveal
+animations fall back to always-visible content without `IntersectionObserver`,
+and `prefers-reduced-motion` is respected.
