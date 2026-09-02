@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Kredens Destine</title>
+  <meta name="description" content="Contact Kredens Destine — request a capability statement, submit a solicitation, or inquire about teaming and subcontracting opportunities.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Multidisciplinary Prime Government Contracting</span>
+      <span>Capability Statement available upon request &mdash; <a href="contact.html">Contact Us</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">KD</span>
+        <span class="brand-text">
+          <span class="brand-name">Kredens Destine</span>
+          <span class="brand-tag">Prime Government Contracting</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="capabilities.html">Capabilities</a></li>
+          <li><a href="contracting.html">Contracting</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact Kredens Destine</span>
+        <h1>Let's Talk About Your Requirement</h1>
+        <p>Contracting officers, program managers, teaming partners, and prospective subcontractors &mdash; we respond promptly and route your inquiry to the right person.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-info-card reveal">
+            <h3>Reach Us Directly</h3>
+            <dl>
+              <div>
+                <dt>General &amp; Contracting Inquiries</dt>
+                <dd><a href="mailto:info@kredensdestine.com">info@kredensdestine.com</a></dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+15550000000">(555) 000-0000</a></dd>
+              </div>
+              <div>
+                <dt>Business Hours</dt>
+                <dd>Monday &ndash; Friday, 8:00 AM &ndash; 6:00 PM ET</dd>
+              </div>
+              <div>
+                <dt>Service Area</dt>
+                <dd>Nationwide &mdash; CONUS delivery</dd>
+              </div>
+              <div>
+                <dt>Response Commitment</dt>
+                <dd>Solicitation and RFI inquiries answered within one business day.</dd>
+              </div>
+            </dl>
+            <p style="font-size: 0.88rem; color: rgba(255,255,255,0.65); border-top: 1px solid rgba(255,255,255,0.15); padding-top: 1rem; margin-top: 0.5rem;">
+              Sending a solicitation? Include the notice or solicitation number and response deadline so we can prioritize it correctly.
+            </p>
+          </div>
+
+          <div class="contact-form reveal">
+            <h2 style="font-size: 1.5rem; margin-bottom: 0.4rem;">Send Us a Message</h2>
+            <p style="color: var(--ink-600); font-size: 0.94rem; margin-bottom: 1.6rem;">Complete the form below and we'll get back to you promptly.</p>
+
+            <form id="contact-form" data-recipient="info@kredensdestine.com" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="cf-org">Agency / Organization</label>
+                  <input type="text" id="cf-org" name="organization" autocomplete="organization">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-email">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="cf-email" name="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="cf-phone">Phone Number</label>
+                  <input type="tel" id="cf-phone" name="phone" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-type">Inquiry Type</label>
+                <select id="cf-type" name="type">
+                  <option>Request a Capability Statement</option>
+                  <option>Solicitation / RFQ / RFP</option>
+                  <option>Sources Sought / Market Research</option>
+                  <option>Teaming or Joint Venture</option>
+                  <option>Subcontractor / Supplier Registration</option>
+                  <option>General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-subject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="cf-subject" name="subject" required placeholder="e.g. Solicitation 47QRAA-25-R-0012 &ndash; Facilities Support">
+              </div>
+
+              <div class="form-group">
+                <label for="cf-message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" rows="6" required placeholder="Describe your requirement, scope, location, and any response deadlines."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-navy">Send Message</button>
+              <p class="form-hint">This form opens your email client with the details pre-filled. Prefer to write directly? Email <a href="mailto:info@kredensdestine.com">info@kredensdestine.com</a>.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Who to contact -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Routing Your Inquiry</span>
+          <h2>Who You'll Hear From</h2>
+          <p>Select the inquiry type that fits and your message reaches the right desk without a hand-off.</p>
+        </div>
+        <div class="card-grid">
+          <div class="value-card reveal">
+            <h3><span class="dot"></span>Contracting Officers</h3>
+            <p>Reach our contracts desk for capability statements, company data, solicitation questions, and past-performance information.</p>
+          </div>
+          <div class="value-card reveal">
+            <h3><span class="dot"></span>Teaming Partners</h3>
+            <p>Business development handles teaming agreements, joint ventures, and pursuit collaboration on larger opportunities.</p>
+          </div>
+          <div class="value-card reveal">
+            <h3><span class="dot"></span>Subcontractors &amp; Suppliers</h3>
+            <p>Submit your company profile, trade qualifications, licensing, and coverage area to join our vendor bench.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Working Against a Deadline?</h2>
+        <p>Note the response date in your message and we'll prioritize it. Time-sensitive solicitations get same-day attention whenever possible.</p>
+        <a href="mailto:info@kredensdestine.com" class="btn btn-gold">Email Us Directly</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-mark">KD</span>
+          <h4>Kredens Destine</h4>
+          <p>A multidisciplinary prime government contracting firm serving federal, state, and local agencies with integrity and precision.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#mission">Mission &amp; Vision</a></li>
+            <li><a href="about.html#values">Core Values</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="capabilities.html#construction">Construction</a></li>
+            <li><a href="capabilities.html#logistics">Logistics</a></li>
+            <li><a href="capabilities.html#facilities">Facilities Support</a></li>
+            <li><a href="capabilities.html#professional">Professional Services</a></li>
+            <li><a href="capabilities.html#technology">Information Technology</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contracting</h4>
+          <ul>
+            <li><a href="contracting.html">Company Data</a></li>
+            <li><a href="contracting.html#naics">NAICS Codes</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="js-year">2026</span> Kredens Destine. All rights reserved.</span>
+        <span>Prime Government Contracting &mdash; Multidisciplinary Solutions</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
