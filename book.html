@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Request a Quote | Kredens Destine</title>
-  <meta name="description" content="Request a quote from Kredens Destine LLC for cleaning, construction and maintenance, counseling, transportation, or accounting support — for your business, property, or home.">
+  <title>Request a Quote | Kredens Destine LLC</title>
+  <meta name="description" content="Request a quote from Kredens Destine LLC for custodial, facilities management, transportation, construction, accounting, behavioral health, food service or residential care requirements.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,8 +28,8 @@
 
   <div class="topbar">
     <div class="container">
-      <span>SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE &amp; CSB</span>
-      <span>Most quotes returned within one business day</span>
+      <span>SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE, CSB &amp; SBR</span>
+      <span><a href="tel:+13038837315">(303) 883-7315</a> &middot; <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a></span>
     </div>
   </div>
 
@@ -39,7 +39,7 @@
         <span class="brand-mark">KD</span>
         <span class="brand-text">
           <span class="brand-name">Kredens Destine</span>
-          <span class="brand-tag">Government &amp; Commercial Services</span>
+          <span class="brand-tag">Government &amp; Professional Services</span>
         </span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -48,9 +48,50 @@
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="government.html">Government</a></li>
-          <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="services">
+              Services <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="services.html">All Divisions</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Active</li>
+              <li><a href="services.html#janitorial">Janitorial &amp; Custodial</a></li>
+              <li><a href="services.html#facilities">Facilities Management &amp; Support</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Expansion</li>
+              <li><a href="services.html#transportation">Transportation</a></li>
+              <li><a href="services.html#construction">Construction &amp; Renovation</a></li>
+              <li><a href="services.html#accounting">Accounting &amp; Financial</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Planned</li>
+              <li><a href="services.html#behavioral">Behavioral Health &amp; Psychology</a></li>
+              <li><a href="services.html#food">Food Services &amp; Catering</a></li>
+              <li><a href="services.html#residential">Residential Care &amp; Assisted Living</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="government">
+              Government <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="capabilities.html">Contracting Capabilities</a></li>
+              <li><a href="certifications.html">Certifications &amp; Registrations</a></li>
+              <li><a href="experience.html">Corporate Experience</a></li>
+              <li><a href="capability-statement.html">Capability Statement</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="company">
+              Company <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="leadership.html">Executive Leadership</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="partnerships.html">Business Partnerships</a></li>
+            </ul>
+          </li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="book.html" class="nav-cta">Request a Quote</a></li>
         </ul>
@@ -64,7 +105,7 @@
       <div class="container">
         <span class="eyebrow">Request a Quote</span>
         <h1>Tell Us What You Need Done</h1>
-        <p>Fill this in and we will come back with a scope and a price &mdash; usually within one business day. For most work we will arrange a walkthrough before quoting, so the number you get is the number you pay.</p>
+        <p>Government agency, business, property manager or household &mdash; describe the requirement and we will come back with a scope and a price, usually within one business day. For most work we arrange a walkthrough before quoting.</p>
       </div>
     </section>
 
@@ -76,69 +117,85 @@
             <h2 style="font-size:1.4rem; margin-bottom:0.4rem;">Service Request</h2>
             <p style="color:var(--ink-600); font-size:0.94rem; margin-bottom:1.8rem;">Fields marked with an asterisk are required. Everything else helps us quote more accurately.</p>
 
-            <form id="quote-form" data-recipient="info@kredensdestine.com">
+            <form id="quote-form" data-recipient="robinsontesfaye@kredens-destine.org">
 
               <fieldset>
-                <legend>1. What do you need?</legend>
+                <legend>1. Which division?</legend>
                 <div class="choice-grid">
                   <label class="choice">
-                    <input type="radio" name="service" value="Janitorial &amp; Cleaning" data-key="cleaning" checked>
-                    <span class="choice-title">Janitorial &amp; Cleaning</span>
-                    <span class="choice-sub">Offices, buildings, homes</span>
+                    <input type="radio" name="service" value="Janitorial &amp; Custodial" data-key="janitorial" checked>
+                    <span class="choice-title">Janitorial &amp; Custodial</span>
+                    <span class="choice-sub">Cleaning, floor care, sanitation</span>
                   </label>
                   <label class="choice">
-                    <input type="radio" name="service" value="Construction &amp; Maintenance" data-key="construction">
-                    <span class="choice-title">Construction &amp; Maintenance</span>
-                    <span class="choice-sub">Repairs, renovation, upkeep</span>
-                  </label>
-                  <label class="choice">
-                    <input type="radio" name="service" value="Counseling &amp; Behavioral Health" data-key="counseling">
-                    <span class="choice-title">Counseling &amp; Behavioral Health</span>
-                    <span class="choice-sub">Individuals, families, employers</span>
+                    <input type="radio" name="service" value="Facilities Management" data-key="facilities">
+                    <span class="choice-title">Facilities Management</span>
+                    <span class="choice-sub">Maintenance, operations, workforce</span>
                   </label>
                   <label class="choice">
                     <input type="radio" name="service" value="Transportation" data-key="transportation">
                     <span class="choice-title">Transportation</span>
-                    <span class="choice-sub">Non-emergency scheduled rides</span>
+                    <span class="choice-sub">Non-emergency, ADA, scheduled</span>
                   </label>
                   <label class="choice">
-                    <input type="radio" name="service" value="Accounting &amp; Business Support" data-key="accounting">
-                    <span class="choice-title">Accounting &amp; Business Support</span>
-                    <span class="choice-sub">Bookkeeping, budgets, audit prep</span>
+                    <input type="radio" name="service" value="Construction &amp; Renovation" data-key="construction">
+                    <span class="choice-title">Construction &amp; Renovation</span>
+                    <span class="choice-sub">Repairs, renovation, projects</span>
                   </label>
                   <label class="choice">
-                    <input type="radio" name="service" value="Something else / not sure" data-key="other">
+                    <input type="radio" name="service" value="Accounting &amp; Financial" data-key="accounting">
+                    <span class="choice-title">Accounting &amp; Financial</span>
+                    <span class="choice-sub">Bookkeeping, budgets, reporting</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="service" value="Behavioral Health &amp; Psychology" data-key="behavioral">
+                    <span class="choice-title">Behavioral Health &amp; Psychology</span>
+                    <span class="choice-sub">Therapy, counseling, consulting</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="service" value="Food Services &amp; Catering" data-key="food">
+                    <span class="choice-title">Food Services &amp; Catering</span>
+                    <span class="choice-sub">Institutional, events, catering</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="service" value="Residential Care" data-key="residential">
+                    <span class="choice-title">Residential Care</span>
+                    <span class="choice-sub">Assisted living, resident support</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="service" value="Something Else" data-key="other">
                     <span class="choice-title">Something Else</span>
-                    <span class="choice-sub">Tell us below &mdash; we will point you right</span>
+                    <span class="choice-sub">Tell us below</span>
                   </label>
                 </div>
               </fieldset>
 
-              <!-- Shown only for the counseling path -->
               <div id="counseling-notice" hidden>
                 <div class="notice urgent" style="margin-bottom:1.5rem;">
                   <strong>If this is an emergency, do not use this form.</strong>
-                  Call <a href="tel:988">988</a> for the Suicide &amp; Crisis Lifeline, or <a href="tel:911">911</a>. This form is not monitored around the clock.
+                  Call or text <a href="tel:988">988</a> for the Suicide &amp; Crisis Lifeline, or call <a href="tel:911">911</a>. This form is not monitored around the clock.
                 </div>
                 <div class="notice" style="margin-bottom:1.9rem;">
                   <strong>Do not include clinical or medical details here.</strong>
-                  Just tell us you would like a call back. A clinician will take your history privately and securely.
+                  Our behavioral health division is in development. Tell us only that you would like to be contacted, and a licensed professional will take any history privately and securely.
                 </div>
               </div>
 
               <fieldset>
-                <legend>2. Where is it?</legend>
+                <legend>2. Who are you, and where?</legend>
                 <div class="form-group">
-                  <label for="qf-proptype">Type of property or client</label>
+                  <label for="qf-proptype">Type of client or property</label>
                   <select id="qf-proptype" name="proptype">
-                    <option>Office or commercial suite</option>
-                    <option>Commercial building / multi-tenant</option>
-                    <option>Home or apartment</option>
-                    <option>Rental property / unit turnover</option>
-                    <option>Clinic or care facility</option>
-                    <option>Nonprofit or community program</option>
-                    <option>Construction site</option>
-                    <option>Individual / personal</option>
+                    <option>Federal government agency</option>
+                    <option>State government agency</option>
+                    <option>County or municipal government</option>
+                    <option>Military installation</option>
+                    <option>Prime contractor (subcontract opportunity)</option>
+                    <option>Healthcare or behavioral health facility</option>
+                    <option>Educational institution</option>
+                    <option>Office or commercial building</option>
+                    <option>Residential community</option>
+                    <option>Home or individual</option>
                     <option>Other</option>
                   </select>
                 </div>
@@ -153,8 +210,8 @@
                   </div>
                 </div>
                 <div class="form-group">
-                  <label for="qf-size">Approximate size <span style="font-weight:400; color:var(--ink-400);">(square feet, rooms, or number of units)</span></label>
-                  <input type="text" id="qf-size" name="size" placeholder="e.g. 4,200 sq ft office — 2 floors">
+                  <label for="qf-size">Scale <span style="font-weight:400; color:var(--ink-400);">(square feet, number of buildings, or number of people)</span></label>
+                  <input type="text" id="qf-size" name="size" placeholder="e.g. 4 buildings, approx. 18,000 sq ft total">
                 </div>
               </fieldset>
 
@@ -169,22 +226,28 @@
                   <label class="choice">
                     <input type="radio" name="frequency" value="Recurring — weekly or more often">
                     <span class="choice-title">Weekly or more</span>
-                    <span class="choice-sub">Nightly, weekly service</span>
+                    <span class="choice-sub">Nightly or weekly service</span>
                   </label>
                   <label class="choice">
                     <input type="radio" name="frequency" value="Recurring — biweekly or monthly">
                     <span class="choice-title">Biweekly / monthly</span>
-                    <span class="choice-sub">Regular but less frequent</span>
+                    <span class="choice-sub">Regular, less frequent</span>
                   </label>
                   <label class="choice">
-                    <input type="radio" name="frequency" value="Ongoing contract">
-                    <span class="choice-title">Ongoing contract</span>
-                    <span class="choice-sub">Long-term arrangement</span>
+                    <input type="radio" name="frequency" value="Ongoing contract or solicitation">
+                    <span class="choice-title">Contract / solicitation</span>
+                    <span class="choice-sub">Formal procurement</span>
                   </label>
                 </div>
-                <div class="form-group" style="margin-top:1.2rem;">
-                  <label for="qf-start">When would you like to start?</label>
-                  <input type="text" id="qf-start" name="start" placeholder="e.g. as soon as possible, or the week of 15 December">
+                <div class="form-row" style="margin-top:1.2rem;">
+                  <div class="form-group">
+                    <label for="qf-start">Preferred start</label>
+                    <input type="text" id="qf-start" name="start" placeholder="e.g. as soon as possible">
+                  </div>
+                  <div class="form-group">
+                    <label for="qf-solicitation">Solicitation no. <span style="font-weight:400; color:var(--ink-400);">(if any)</span></label>
+                    <input type="text" id="qf-solicitation" name="solicitation">
+                  </div>
                 </div>
               </fieldset>
 
@@ -196,7 +259,7 @@
                     <input type="text" id="qf-name" name="name" required autocomplete="name">
                   </div>
                   <div class="form-group">
-                    <label for="qf-org">Company or organization</label>
+                    <label for="qf-org">Agency, company or organization</label>
                     <input type="text" id="qf-org" name="organization" autocomplete="organization">
                   </div>
                 </div>
@@ -225,12 +288,12 @@
                 <legend>5. Anything else we should know?</legend>
                 <div class="form-group">
                   <label for="qf-details">Details <span aria-hidden="true">*</span></label>
-                  <textarea id="qf-details" name="details" rows="5" required placeholder="Describe the work, access hours, parking, pets, security requirements, or anything that affects the job."></textarea>
+                  <textarea id="qf-details" name="details" rows="5" required placeholder="Describe the work, access hours, security or badging requirements, or anything else that affects the job."></textarea>
                 </div>
               </fieldset>
 
               <button type="submit" class="btn btn-navy">Send Request</button>
-              <p class="form-hint">This opens your email app with the details filled in &mdash; nothing is stored on this website. Prefer to call or write directly? See <a href="contact.html">our contact details</a>.</p>
+              <p class="form-hint">This opens your email app with the details filled in &mdash; nothing is stored on this website. Prefer to call? <a href="tel:+13038837315">(303) 883-7315</a>.</p>
             </form>
           </div>
 
@@ -239,7 +302,7 @@
               <h3>What Happens Next</h3>
               <ul>
                 <li>We read your request and reply, usually within one business day</li>
-                <li>For most work we arrange a walkthrough of the space</li>
+                <li>For most work we arrange a walkthrough of the site</li>
                 <li>You get the scope and the price in writing</li>
                 <li>If you accept, we schedule a start date and name your point of contact</li>
               </ul>
@@ -248,28 +311,30 @@
             <div class="panel-light reveal">
               <h3>Why Clients Pick Us</h3>
               <ul>
+                <li>SDVOSB, SWaM, VSBE, CSB and SBR certified</li>
                 <li>Background-screened, supervised workforce</li>
-                <li>Written scope and quality checklist, not a handshake</li>
-                <li>Insured, with certificates provided on request</li>
-                <li>Standards built performing on government contracts</li>
-                <li>Veteran-owned, and you deal with the owners</li>
+                <li>Written scope and quality checklist</li>
+                <li>Insured, with certificates on request</li>
+                <li>CPA-supervised invoicing accuracy</li>
+                <li>You deal directly with the owners</li>
               </ul>
             </div>
 
             <div class="panel-light reveal">
               <h3>Prefer to Talk?</h3>
-              <p>Some jobs are easier to explain out loud. Call us and we will scope it with you on the phone.</p>
-              <p style="margin-top:0.7rem;">
-                <!-- Replace with the real booking phone number -->
-                <span class="tbd">Add phone number</span>
+              <p>Some requirements are easier to explain out loud. Call and we will scope it with you on the phone.</p>
+              <p style="margin-top:0.8rem; font-size:1.05rem; font-weight:700;">
+                <a href="tel:+13038837315">(303) 883-7315</a>
               </p>
-              <p style="margin-top:0.9rem;"><a href="contact.html" class="btn btn-outline-navy">Contact Details</a></p>
+              <p style="margin-top:0.3rem; font-size:0.9rem;">
+                <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a>
+              </p>
             </div>
 
             <div class="panel-light reveal">
               <h3>Government Buyer?</h3>
-              <p>If you are a contracting officer or buying for an agency, the government side of the house has its own page with company data, NAICS codes, and our capability statement.</p>
-              <p style="margin-top:0.9rem;"><a href="government.html" class="btn btn-outline-navy">Government Contracting</a></p>
+              <p>Contracting officers and buyers can find company data, certifications, NAICS codes and our capability statement on the government pages.</p>
+              <p style="margin-top:0.9rem;"><a href="capabilities.html" class="btn btn-outline-navy">Contracting Capabilities</a></p>
             </div>
           </aside>
 
@@ -285,27 +350,33 @@
         <div class="footer-brand">
           <span class="brand-mark">KD</span>
           <span class="footer-name">Kredens Destine LLC</span>
-          <p>A service-disabled veteran-owned company serving government agencies, businesses, and households.</p>
-          <p style="margin-top:0.6rem;">10585 Starfire Lane<br>Waldorf, MD 20603</p>
-          <p class="footer-certs">SDVOSB &middot; VA SWaM &middot; MD VSBE &amp; CSB</p>
+          <p>A service-disabled veteran-owned multidisciplinary government contracting and professional services company.</p>
+          <p style="margin-top:0.7rem;">
+            Waldorf, Maryland<br>
+            <a href="tel:+13038837315">(303) 883-7315</a><br>
+            <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a>
+          </p>
+          <p class="footer-certs">SDVOSB &middot; SWaM &middot; VSBE &middot; CSB &middot; SBR</p>
         </div>
         <div>
-          <h4>Services</h4>
+          <h4>Divisions</h4>
           <ul>
-            <li><a href="services.html#cleaning">Janitorial &amp; Cleaning</a></li>
-            <li><a href="services.html#construction">Construction &amp; Maintenance</a></li>
-            <li><a href="services.html#counseling">Counseling &amp; Behavioral Health</a></li>
+            <li><a href="services.html#janitorial">Janitorial &amp; Custodial</a></li>
+            <li><a href="services.html#facilities">Facilities Management</a></li>
             <li><a href="services.html#transportation">Transportation</a></li>
-            <li><a href="services.html#accounting">Accounting &amp; Business Support</a></li>
+            <li><a href="services.html#construction">Construction &amp; Renovation</a></li>
+            <li><a href="services.html#accounting">Accounting &amp; Financial</a></li>
+            <li><a href="services.html#behavioral">Behavioral Health</a></li>
+            <li><a href="services.html#food">Food Services &amp; Catering</a></li>
+            <li><a href="services.html#residential">Residential Care</a></li>
           </ul>
         </div>
         <div>
           <h4>Government</h4>
           <ul>
-            <li><a href="government.html">Government Contracting</a></li>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="past-performance.html">Past Performance</a></li>
-            <li><a href="contracting.html">Company Data &amp; NAICS</a></li>
+            <li><a href="capabilities.html">Contracting Capabilities</a></li>
+            <li><a href="certifications.html">Certifications &amp; Registrations</a></li>
+            <li><a href="experience.html">Corporate Experience</a></li>
             <li><a href="capability-statement.html">Capability Statement</a></li>
           </ul>
         </div>
@@ -313,16 +384,17 @@
           <h4>Company</h4>
           <ul>
             <li><a href="about.html">About Us</a></li>
-            <li><a href="about.html#leadership">Leadership</a></li>
-            <li><a href="about.html#compliance">Quality &amp; Compliance</a></li>
+            <li><a href="leadership.html">Executive Leadership</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="partnerships.html">Business Partnerships</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
             <li><a href="book.html">Request a Quote</a></li>
-            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Kredens Destine LLC. All rights reserved.</span>
-        <span>SDVOSB &mdash; Government &amp; Commercial Services</span>
+        <span>&copy; <span class="js-year">2026</span> Kredens Destine LLC. All rights reserved. Established 2021.</span>
+        <span>Federal &middot; State &middot; Local Government Contractor</span>
       </div>
     </div>
   </footer>

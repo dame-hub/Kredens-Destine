@@ -1040,3 +1040,318 @@ h3 { font-size: 1.25rem; }
   .svc-cat > header .btn { justify-self: start; }
   .svc-body { padding: 1.4rem; }
 }
+
+/* ==========================================================================
+   Corporate expansion — dropdown nav, divisions, leadership, careers
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Dropdown navigation
+   -------------------------------------------------------------------------- */
+
+.site-nav li.has-sub { position: relative; }
+
+.site-nav .sub-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-900);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0.35rem 0;
+  cursor: pointer;
+}
+.site-nav .sub-toggle:hover,
+.site-nav li.has-sub.open > .sub-toggle,
+.site-nav .sub-toggle.active { color: var(--navy-700); border-bottom-color: var(--gold-500); }
+.site-nav .sub-toggle .caret {
+  width: 0; height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform 0.18s ease;
+}
+.site-nav li.has-sub.open > .sub-toggle .caret { transform: rotate(180deg); }
+
+.site-nav .sub-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: -0.9rem;
+  min-width: 17rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold-500);
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  padding: 0.5rem 0;
+  flex-direction: column;
+  gap: 0;
+  z-index: 120;
+}
+.site-nav li.has-sub.open > .sub-menu { display: flex; }
+
+/* Hover opens the menu only on devices that actually hover. On touch, a tap
+   fires mouseenter *and* click, so hovering here would re-close the menu. */
+@media (hover: hover) and (pointer: fine) {
+  @media (min-width: 861px) {
+    .site-nav li.has-sub:hover > .sub-menu { display: flex; }
+  }
+}
+.site-nav .sub-menu li { width: 100%; }
+.site-nav .sub-menu a {
+  display: block;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-900);
+  border-bottom: none;
+  white-space: nowrap;
+}
+.site-nav .sub-menu a:hover,
+.site-nav .sub-menu a.active { background: var(--gold-100); color: var(--navy-800); border-bottom: none; }
+.site-nav .sub-menu .sub-head {
+  padding: 0.45rem 1.1rem 0.3rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.site-nav .sub-menu .sub-rule { height: 1px; background: var(--line); margin: 0.4rem 0; }
+
+/* --------------------------------------------------------------------------
+   Division cards & status
+   -------------------------------------------------------------------------- */
+
+.div-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+
+.div-card {
+  display: block;
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.4rem 1.4rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.div-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.div-card .div-icon {
+  width: 44px; height: 44px;
+  border-radius: 9px;
+  background: var(--navy-800);
+  color: var(--gold-400);
+  display: grid;
+  place-items: center;
+  margin-bottom: 0.9rem;
+}
+.div-card .div-icon svg { width: 22px; height: 22px; }
+.div-card h3 { font-size: 1.04rem; margin-bottom: 0.4rem; line-height: 1.25; }
+.div-card p { font-size: 0.88rem; color: var(--ink-600); }
+.div-card .div-go { display: inline-block; margin-top: 0.7rem; font-size: 0.85rem; font-weight: 600; color: var(--navy-700); }
+.div-card:hover .div-go { color: var(--gold-500); }
+
+/* status pills — the label states where a division actually stands */
+.status {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 0.18rem 0.55rem;
+  white-space: nowrap;
+  margin-bottom: 0.7rem;
+}
+.status-active { background: var(--navy-800); color: var(--gold-400); }
+.status-expansion { background: var(--gold-100); color: #7a5f0d; border: 1px solid var(--gold-400); }
+.status-planned { background: #eef1f6; color: var(--ink-600); border: 1px solid var(--line); }
+
+h3 .status, h2 .status { margin-bottom: 0; margin-left: 0.6rem; vertical-align: middle; }
+
+.status-key { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin-bottom: 2.25rem; }
+.status-key div { display: flex; align-items: center; gap: 0.6rem; font-size: 0.88rem; color: var(--ink-600); max-width: 19rem; }
+.section.navy .status-key div { color: rgba(255, 255, 255, 0.78); }
+
+/* --------------------------------------------------------------------------
+   Executive leadership
+   -------------------------------------------------------------------------- */
+
+.exec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+
+.exec {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.exec > header {
+  background: var(--navy-800);
+  border-bottom: 3px solid var(--gold-500);
+  padding: 1.7rem 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+.exec .exec-mono {
+  width: 62px; height: 62px;
+  flex: none;
+  border-radius: 50%;
+  border: 2px solid var(--gold-500);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--gold-400);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.exec .exec-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--white); display: block; line-height: 1.2; }
+.exec .exec-role { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-400); font-weight: 600; }
+.exec .exec-body { padding: 1.7rem 1.8rem; }
+.exec .exec-body > p { font-size: 0.94rem; color: var(--ink-600); margin-bottom: 1.1rem; }
+
+.cred-block + .cred-block { margin-top: 1.1rem; }
+.cred-block h4 {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--gold-500);
+  margin-bottom: 0.45rem;
+}
+.cred-block ul { list-style: none; display: grid; gap: 0.3rem; }
+.cred-block li { position: relative; padding-left: 1.3rem; font-size: 0.91rem; color: var(--ink-600); }
+.cred-block li::before { content: "▪"; position: absolute; left: 0.25rem; color: var(--gold-500); }
+
+/* --------------------------------------------------------------------------
+   Certifications — detail table
+   -------------------------------------------------------------------------- */
+
+.cert-detail {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold-500);
+  border-radius: var(--radius);
+  padding: 1.6rem 1.7rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.25rem;
+}
+.cert-detail h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+.cert-detail .cert-issuer { font-size: 0.74rem; letter-spacing: 0.11em; text-transform: uppercase; color: var(--ink-400); font-weight: 700; display: block; margin-bottom: 0.7rem; }
+.cert-detail p { font-size: 0.92rem; color: var(--ink-600); }
+.cert-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 0.9rem; padding-top: 0.9rem; border-top: 1px solid var(--line); }
+.cert-meta div { font-size: 0.85rem; }
+.cert-meta dt { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-400); font-weight: 700; }
+.cert-meta dd { color: var(--navy-800); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* --------------------------------------------------------------------------
+   Corporate experience — anonymised facility types
+   -------------------------------------------------------------------------- */
+
+.exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.exp-item {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.3rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+.exp-item h4 { font-family: var(--font-body); font-size: 0.96rem; color: var(--navy-800); margin-bottom: 0.35rem; }
+.exp-item p { font-size: 0.88rem; color: var(--ink-600); }
+
+/* --------------------------------------------------------------------------
+   Careers
+   -------------------------------------------------------------------------- */
+
+.role-list { display: grid; gap: 1rem; }
+.role {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem 1.6rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.25rem;
+  align-items: center;
+}
+.role h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+.role p { font-size: 0.91rem; color: var(--ink-600); }
+.role .role-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.7rem; }
+.role .role-tags span {
+  font-size: 0.73rem;
+  font-weight: 600;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  color: var(--ink-600);
+}
+
+/* --------------------------------------------------------------------------
+   Partnerships
+   -------------------------------------------------------------------------- */
+
+.partner-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.partner-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy-700);
+  border-radius: var(--radius);
+  padding: 1.8rem 1.6rem;
+  box-shadow: var(--shadow-sm);
+}
+.partner-card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.partner-card p { font-size: 0.92rem; color: var(--ink-600); }
+.partner-card ul { list-style: none; margin-top: 0.8rem; display: grid; gap: 0.3rem; }
+.partner-card li { position: relative; padding-left: 1.3rem; font-size: 0.89rem; color: var(--ink-600); }
+.partner-card li::before { content: "✓"; position: absolute; left: 0; color: var(--gold-500); font-weight: 700; }
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .div-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .div-grid { grid-template-columns: repeat(2, 1fr); }
+  .exec-grid { grid-template-columns: 1fr; }
+  .exp-grid, .partner-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  /* dropdowns become inline accordions inside the hamburger panel */
+  .site-nav .sub-toggle { display: flex; width: 100%; justify-content: space-between; padding: 0.85rem 1.5rem; border-bottom: none; }
+  .site-nav .sub-toggle:hover, .site-nav li.has-sub.open > .sub-toggle { background: var(--paper); border-bottom-color: transparent; }
+  .site-nav .sub-menu {
+    position: static;
+    min-width: 0;
+    border: none;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0.25rem 0 0.5rem;
+    background: var(--paper);
+  }
+  .site-nav .sub-menu a { padding: 0.6rem 1.5rem 0.6rem 2.4rem; }
+  .site-nav .sub-menu .sub-head { padding-left: 1.5rem; }
+}
+
+@media (max-width: 720px) {
+  .div-grid { grid-template-columns: 1fr; }
+  .exp-grid, .partner-grid { grid-template-columns: 1fr; }
+  .role { grid-template-columns: 1fr; }
+  .role .btn { justify-self: start; }
+  .status-key { gap: 0.9rem; }
+  .cert-meta { gap: 0.6rem 1.25rem; }
+}

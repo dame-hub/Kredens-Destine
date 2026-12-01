@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Capability Statement | Kredens Destine</title>
-  <meta name="description" content="Kredens Destine LLC capability statement — SDVOSB multidisciplinary prime government contractor. Core competencies, past performance, certifications, NAICS codes, and company information.">
+  <title>Capability Statement | Kredens Destine LLC</title>
+  <meta name="description" content="Kredens Destine LLC capability statement — SDVOSB multidisciplinary government contractor. Core competencies, company data, certifications, registrations and differentiators on a single printable page.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,130 +22,91 @@
     }, 2500);
   </script>
   <style>
-    /* ------------------------------------------------------------------
-       Capability statement — screen presentation of a print document
-       ------------------------------------------------------------------ */
-    .cs-toolbar {
-      background: var(--navy-900);
-      color: rgba(255, 255, 255, 0.85);
-      padding: 1rem 0;
-    }
-    .cs-toolbar .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-    .cs-toolbar p { font-size: 0.88rem; margin: 0; }
-    .cs-toolbar .actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    /* Capability statement — screen presentation of a print document */
+    .cs-toolbar { background: var(--navy-900); color: rgba(255,255,255,0.85); padding: 1rem 0; }
+    .cs-toolbar .container { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .cs-toolbar p { font-size:0.88rem; margin:0; }
+    .cs-toolbar .actions { display:flex; gap:0.75rem; flex-wrap:wrap; }
 
     .cs-stage { padding: 2.5rem 0 4rem; background: var(--paper); }
-
     .cs-sheet {
-      background: var(--white);
-      max-width: 8.5in;
-      margin: 0 auto;
-      padding: 0.55in 0.6in;
-      box-shadow: var(--shadow-md);
+      background: var(--white); max-width: 8.5in; margin: 0 auto;
+      padding: 0.55in 0.6in; box-shadow: var(--shadow-md);
       border-top: 6px solid var(--gold-500);
-      font-size: 10.5pt;
-      line-height: 1.45;
-      color: var(--ink-900);
+      font-size: 10.5pt; line-height: 1.45; color: var(--ink-900);
     }
+    .cs-head { display:flex; align-items:flex-start; gap:1rem; border-bottom:2px solid var(--navy-800); padding-bottom:0.75rem; margin-bottom:0.9rem; }
+    .cs-head .brand-mark { width:62px; height:62px; font-size:1.4rem; }
+    .cs-head h1 { font-size:24pt; line-height:1.05; margin-bottom:0.15rem; }
+    .cs-head .cs-sub { font-size:9pt; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-600); font-weight:600; }
+    .cs-head .cs-certs { font-size:9pt; font-weight:700; color:var(--gold-500); margin-top:0.3rem; letter-spacing:0.03em; }
 
-    .cs-head { display: flex; align-items: flex-start; gap: 1rem; border-bottom: 2px solid var(--navy-800); padding-bottom: 0.75rem; margin-bottom: 0.9rem; }
-    .cs-head .brand-mark { width: 62px; height: 62px; font-size: 1.4rem; }
-    .cs-head h1 { font-size: 24pt; line-height: 1.05; margin-bottom: 0.15rem; }
-    .cs-head .cs-sub { font-size: 9pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-600); font-weight: 600; }
-    .cs-head .cs-certs { font-size: 9pt; font-weight: 700; color: var(--gold-500); margin-top: 0.3rem; letter-spacing: 0.03em; }
-
-    .cs-cols { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.25rem; }
-
-    .cs-block { margin-bottom: 0.95rem; break-inside: avoid; }
+    .cs-cols { display:grid; grid-template-columns:1.35fr 1fr; gap:1.25rem; }
+    .cs-block { margin-bottom:0.95rem; break-inside:avoid; }
     .cs-block h2 {
-      font-family: var(--font-body);
-      font-size: 9.5pt;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      color: var(--white);
-      background: var(--navy-800);
-      padding: 0.28rem 0.6rem;
-      border-left: 4px solid var(--gold-500);
-      margin-bottom: 0.5rem;
+      font-family:var(--font-body); font-size:9.5pt; font-weight:700; letter-spacing:0.13em;
+      text-transform:uppercase; color:var(--white); background:var(--navy-800);
+      padding:0.28rem 0.6rem; border-left:4px solid var(--gold-500); margin-bottom:0.5rem;
     }
-    .cs-block h3 { font-family: var(--font-body); font-size: 10pt; font-weight: 700; color: var(--navy-800); margin-bottom: 0.1rem; }
-    .cs-block p { margin-bottom: 0.45rem; }
-    .cs-block ul { list-style: none; margin-bottom: 0.5rem; }
-    .cs-block li { position: relative; padding-left: 0.85rem; margin-bottom: 0.15rem; }
-    .cs-block li::before { content: "▪"; position: absolute; left: 0; color: var(--gold-500); }
+    .cs-block h3 { font-family:var(--font-body); font-size:10pt; font-weight:700; color:var(--navy-800); margin-bottom:0.1rem; }
+    .cs-block p { margin-bottom:0.45rem; }
+    .cs-block ul { list-style:none; margin-bottom:0.5rem; }
+    .cs-block li { position:relative; padding-left:0.85rem; margin-bottom:0.15rem; }
+    .cs-block li::before { content:"\25AA"; position:absolute; left:0; color:var(--gold-500); }
 
-    .cs-comp { margin-bottom: 0.6rem; }
-    .cs-comp .cs-status { font-size: 7.5pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-400); }
+    .cs-comp { margin-bottom:0.6rem; }
+    .cs-comp .cs-status { font-size:7.5pt; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-400); }
 
-    .cs-data { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
-    .cs-data th, .cs-data td { text-align: left; padding: 0.2rem 0; vertical-align: top; border-bottom: 1px solid var(--line); }
-    .cs-data th { font-family: var(--font-body); font-weight: 700; color: var(--navy-800); white-space: nowrap; padding-right: 0.6rem; width: 42%; }
+    .cs-data { width:100%; border-collapse:collapse; font-size:9.5pt; }
+    .cs-data th, .cs-data td { text-align:left; padding:0.2rem 0; vertical-align:top; border-bottom:1px solid var(--line); }
+    .cs-data th { font-family:var(--font-body); font-weight:700; color:var(--navy-800); white-space:nowrap; padding-right:0.6rem; width:40%; }
 
-    .cs-naics { font-size: 9.5pt; }
-    .cs-naics span { font-weight: 700; color: var(--navy-800); }
+    .cs-naics { font-size:9.5pt; }
+    .cs-naics span { font-weight:700; color:var(--navy-800); }
 
-    .cs-contact { background: var(--gold-100); border: 1px solid var(--gold-400); border-radius: 6px; padding: 0.6rem 0.75rem; font-size: 9.5pt; }
-    .cs-contact strong { color: var(--navy-800); }
+    .cs-contact { background:var(--gold-100); border:1px solid var(--gold-400); border-radius:6px; padding:0.6rem 0.75rem; font-size:9.5pt; }
+    .cs-contact strong { color:var(--navy-800); }
+    .cs-contact a { color:var(--navy-800); }
 
-    .cs-foot {
-      border-top: 2px solid var(--navy-800);
-      margin-top: 0.75rem;
-      padding-top: 0.5rem;
-      font-size: 8.5pt;
-      color: var(--ink-400);
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
+    .cs-foot { border-top:2px solid var(--navy-800); margin-top:0.75rem; padding-top:0.5rem; font-size:8.5pt;
+      color:var(--ink-400); display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
 
     @media (max-width: 800px) {
-      .cs-sheet { padding: 1.25rem; font-size: 11pt; }
-      .cs-cols { grid-template-columns: 1fr; }
-      .cs-head { flex-direction: column; }
+      .cs-sheet { padding:1.25rem; font-size:11pt; }
+      .cs-cols { grid-template-columns:1fr; }
+      .cs-head { flex-direction:column; }
     }
 
-    /* ------------------------------------------------------------------
-       Print: emit a clean one-page document
-       ------------------------------------------------------------------ */
     @page { size: letter portrait; margin: 0.35in; }
 
-    /* Tuned so the whole statement lands on a single letter page. If you add
-       content, re-check the page count before distributing. */
+    /* Tuned so the whole statement lands on a single letter page.
+       If you add content, re-check the page count before distributing. */
     @media print {
-      .topbar, .site-header, .cs-toolbar, .site-footer, .skip-link { display: none !important; }
+      .topbar, .site-header, .cs-toolbar, .site-footer, .skip-link { display:none !important; }
       body { background: var(--white); }
-      .cs-stage { padding: 0; background: var(--white); }
-      .cs-sheet {
-        box-shadow: none;
-        max-width: none;
-        margin: 0;
-        padding: 0.12in 0 0;
-        border-top: 4px solid var(--gold-500);
-        font-size: 7.4pt;
-        line-height: 1.24;
-      }
-      .cs-head { padding-bottom: 0.35rem; margin-bottom: 0.5rem; gap: 0.6rem; }
-      .cs-head h1 { font-size: 17pt; }
-      .cs-head .brand-mark { width: 42px; height: 42px; font-size: 1rem; border-width: 2px; }
-      .cs-head .cs-sub { font-size: 7pt; }
-      .cs-head .cs-certs { font-size: 7pt; margin-top: 0.15rem; }
-      .cs-cols { gap: 0.85rem; }
-      .cs-block { margin-bottom: 0.5rem; }
-      .cs-block h2 { font-size: 7pt; padding: 0.14rem 0.4rem; margin-bottom: 0.3rem; letter-spacing: 0.1em; }
-      .cs-block h3 { font-size: 7.4pt; }
-      .cs-block p { margin-bottom: 0.25rem; }
-      .cs-block ul { margin-bottom: 0.28rem; }
-      .cs-block li { margin-bottom: 0.04rem; padding-left: 0.7rem; }
-      .cs-comp { margin-bottom: 0.34rem; }
-      .cs-comp .cs-status { font-size: 6.2pt; }
-      .cs-data, .cs-naics, .cs-contact { font-size: 7pt; }
-      .cs-data th, .cs-data td { padding: 0.1rem 0; }
-      .cs-contact { padding: 0.35rem 0.5rem; }
-      .cs-foot { font-size: 6.2pt; margin-top: 0.4rem; padding-top: 0.3rem; }
+      .cs-stage { padding:0; background:var(--white); }
+      .cs-sheet { box-shadow:none; max-width:none; margin:0; padding:0.12in 0 0;
+        border-top:4px solid var(--gold-500); font-size:7.2pt; line-height:1.22; }
+      .cs-head { padding-bottom:0.3rem; margin-bottom:0.45rem; gap:0.55rem; }
+      .cs-head h1 { font-size:16pt; }
+      .cs-head .brand-mark { width:40px; height:40px; font-size:0.95rem; border-width:2px; }
+      .cs-head .cs-sub { font-size:6.8pt; }
+      .cs-head .cs-certs { font-size:6.8pt; margin-top:0.12rem; }
+      .cs-cols { gap:0.8rem; }
+      .cs-block { margin-bottom:0.45rem; }
+      .cs-block h2 { font-size:6.8pt; padding:0.12rem 0.38rem; margin-bottom:0.26rem; letter-spacing:0.1em; }
+      .cs-block h3 { font-size:7.2pt; }
+      .cs-block p { margin-bottom:0.22rem; }
+      .cs-block ul { margin-bottom:0.24rem; }
+      .cs-block li { margin-bottom:0.03rem; padding-left:0.68rem; }
+      .cs-comp { margin-bottom:0.3rem; }
+      .cs-comp .cs-status { font-size:6pt; }
+      .cs-data, .cs-naics, .cs-contact { font-size:6.8pt; }
+      .cs-data th, .cs-data td { padding:0.08rem 0; }
+      .cs-contact { padding:0.32rem 0.45rem; }
+      .cs-foot { font-size:6pt; margin-top:0.35rem; padding-top:0.28rem; }
       a { color: var(--ink-900); text-decoration: none; }
-      .reveal, .js .reveal { opacity: 1; transform: none; }
+      .reveal, .js .reveal { opacity:1; transform:none; }
     }
   </style>
 </head>
@@ -155,8 +116,8 @@
 
   <div class="topbar">
     <div class="container">
-      <span>SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE &amp; CSB</span>
-      <span>Capability statement &mdash; <a href="capability-statement.html">view &amp; download</a></span>
+      <span>SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE, CSB &amp; SBR</span>
+      <span><a href="tel:+13038837315">(303) 883-7315</a> &middot; <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a></span>
     </div>
   </div>
 
@@ -166,7 +127,7 @@
         <span class="brand-mark">KD</span>
         <span class="brand-text">
           <span class="brand-name">Kredens Destine</span>
-          <span class="brand-tag">Government &amp; Commercial Services</span>
+          <span class="brand-tag">Government &amp; Professional Services</span>
         </span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -175,9 +136,50 @@
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="government.html">Government</a></li>
-          <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="services">
+              Services <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="services.html">All Divisions</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Active</li>
+              <li><a href="services.html#janitorial">Janitorial &amp; Custodial</a></li>
+              <li><a href="services.html#facilities">Facilities Management &amp; Support</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Expansion</li>
+              <li><a href="services.html#transportation">Transportation</a></li>
+              <li><a href="services.html#construction">Construction &amp; Renovation</a></li>
+              <li><a href="services.html#accounting">Accounting &amp; Financial</a></li>
+              <li class="sub-rule" aria-hidden="true"></li>
+              <li class="sub-head">Planned</li>
+              <li><a href="services.html#behavioral">Behavioral Health &amp; Psychology</a></li>
+              <li><a href="services.html#food">Food Services &amp; Catering</a></li>
+              <li><a href="services.html#residential">Residential Care &amp; Assisted Living</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="government">
+              Government <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="capabilities.html">Contracting Capabilities</a></li>
+              <li><a href="certifications.html">Certifications &amp; Registrations</a></li>
+              <li><a href="experience.html">Corporate Experience</a></li>
+              <li><a href="capability-statement.html">Capability Statement</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" class="sub-toggle" aria-expanded="false" data-section="company">
+              Company <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="sub-menu">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="leadership.html">Executive Leadership</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="partnerships.html">Business Partnerships</a></li>
+            </ul>
+          </li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="book.html" class="nav-cta">Request a Quote</a></li>
         </ul>
@@ -202,104 +204,97 @@
         <span class="brand-mark">KD</span>
         <div>
           <h1>Kredens Destine LLC</h1>
-          <span class="cs-sub">Multidisciplinary Prime Government Contractor</span>
-          <div class="cs-certs">SDVOSB &middot; Virginia SWaM &middot; Maryland VSBE &amp; CSB &middot; SAM.gov &middot; eVA &middot; eMMA</div>
+          <span class="cs-sub">Multidisciplinary Government Contracting &amp; Professional Services</span>
+          <div class="cs-certs">SDVOSB &middot; VA SWaM &amp; Micro Business &middot; MD VSBE, CSB &amp; SBR &middot; SAM.gov &middot; eVA &middot; eMMA</div>
         </div>
       </div>
 
       <div class="cs-cols">
 
-        <!-- Left column -->
         <div>
           <section class="cs-block">
             <h2>Company Description</h2>
-            <p>Kredens Destine LLC is a multidisciplinary consulting and contracting firm providing facility services, behavioral health staffing, program management, transportation, and administrative support to federal, state, and local agencies. We deliver mission-ready personnel, operational support solutions, and high-quality service delivery across multiple sectors.</p>
-            <p>Our company is veteran-led and performance-driven, with a strong emphasis on compliance, documentation, and reliability &mdash; supporting agencies with scalable staffing, rapid deployment capability, and a commitment to excellence, integrity, and efficient service delivery.</p>
+            <p>Kredens Destine LLC is a service-disabled veteran-owned, multidisciplinary government contracting and professional services company headquartered in Waldorf, Maryland and established in 2021.</p>
+            <p>The company provides custodial services, facility support, operational management and workforce solutions while expanding its capabilities into transportation, construction, behavioral health, accounting, food services and residential care. We are committed to delivering reliable, cost-effective and high-quality services through accountability, professionalism, operational efficiency and continuous improvement.</p>
           </section>
 
           <section class="cs-block">
             <h2>Core Competencies</h2>
 
             <div class="cs-comp">
-              <h3>Janitorial &amp; Facility Support <span class="cs-status">— Core Service Line</span></h3>
+              <h3>Janitorial &amp; Custodial Services <span class="cs-status">&mdash; Active</span></h3>
               <ul>
-                <li>Daily custodial operations for government offices and public-facing service centers</li>
-                <li>Controlled and restricted-access environment cleaning</li>
-                <li>Floor care &mdash; stripping, sealing, waxing, burnishing, carpet extraction</li>
-                <li>Sanitization &amp; disinfection; periodic and detail services</li>
-                <li>Light maintenance support, QA &amp; site inspections</li>
+                <li>Commercial and government facility cleaning; office and administrative buildings</li>
+                <li>Restroom sanitation and disinfection; deep cleaning; window cleaning</li>
+                <li>Floor stripping, waxing and polishing; carpet shampooing and extraction</li>
+                <li>Multi-facility custodial management; supplies and equipment management</li>
+                <li>Quality assurance inspections</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Behavioral Health &amp; Human Services</h3>
+              <h3>Facilities Management &amp; Support <span class="cs-status">&mdash; Active</span></h3>
               <ul>
-                <li>Counseling &amp; therapy staffing; trauma-informed care</li>
-                <li>Crisis intervention support &amp; case management assistance</li>
-                <li>Youth, adult, &amp; family services</li>
-                <li>Clinical documentation &amp; reporting</li>
+                <li>Facility maintenance and building operations support</li>
+                <li>Workforce management; government contract administration</li>
+                <li>Quality control and inspections; logistics and resource management</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Consulting, Professional &amp; Accounting Support</h3>
+              <h3>Transportation Services <span class="cs-status">&mdash; Expansion</span></h3>
               <ul>
-                <li>Program management &amp; oversight; policy implementation support</li>
-                <li>CPA-led accounting, budget development &amp; cost analysis</li>
-                <li>Compliance, audit readiness &amp; internal controls review</li>
-                <li>Training, workforce development &amp; administrative staffing</li>
+                <li>Non-emergency medical and behavioral health transportation</li>
+                <li>ADA-accessible, scheduled and on-demand transportation</li>
+                <li>Government and institutional transportation; coordination and logistics</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Transportation Services</h3>
+              <h3>Construction &amp; Renovation <span class="cs-status">&mdash; Expansion</span></h3>
               <ul>
-                <li>Non-emergency client and passenger transportation</li>
-                <li>Scheduled routes and appointment-based transport</li>
-                <li>Screened, trained drivers; vehicle maintenance &amp; trip reporting</li>
+                <li>General construction; commercial and government facility renovation</li>
+                <li>Building repairs, improvements and facility modernization</li>
+                <li>Construction project management and subcontractor management</li>
               </ul>
             </div>
 
             <div class="cs-comp">
-              <h3>Construction &amp; Facility Maintenance <span class="cs-status">— Division in Development</span></h3>
+              <h3>Accounting &amp; Financial Services <span class="cs-status">&mdash; Expansion</span></h3>
               <ul>
-                <li>Preventive and corrective maintenance; work order response</li>
-                <li>Minor construction, repair, alteration, and interior finishes</li>
-                <li>Grounds maintenance and seasonal services</li>
+                <li>Accounting, bookkeeping and financial reporting</li>
+                <li>Budget preparation; financial analysis and consulting</li>
+                <li>Government contract financial administration; internal controls</li>
               </ul>
             </div>
-          </section>
 
-          <section class="cs-block">
-            <h2>Past Performance</h2>
-            <ul>
-              <li><strong>Virginia DMV &mdash; Rocky Mount CSC.</strong> Janitorial and facility support, public-facing customer service center. Prime.</li>
-              <li><strong>Virginia DMV &mdash; Jonesville CSC.</strong> Janitorial and facility support, rural customer service center. Prime.</li>
-              <li><strong>Virginia DWR &mdash; Verona Office.</strong> Facility cleaning and support services, agency office and operations space. Prime.</li>
-            </ul>
-            <p style="font-size:8.5pt; color:var(--ink-400);">Contract numbers, periods of performance, and contracting officer references furnished to government evaluators on request.</p>
+            <div class="cs-comp">
+              <h3>Behavioral Health, Food Service &amp; Residential Care <span class="cs-status">&mdash; Planned</span></h3>
+              <ul>
+                <li>Therapy, counseling and industrial-organizational psychology consulting</li>
+                <li>Institutional food services and catering</li>
+                <li>Non-medical residential care and assisted living support</li>
+              </ul>
+            </div>
           </section>
         </div>
 
-        <!-- Right column -->
         <div>
           <section class="cs-block">
-            <h2>Company Information</h2>
+            <h2>Company Data</h2>
             <table class="cs-data">
               <tbody>
                 <tr><th>Legal Name</th><td>Kredens Destine LLC</td></tr>
-                <tr><th>Address</th><td>10585 Starfire Lane<br>Waldorf, MD 20603</td></tr>
-                <!-- Replace the placeholders below with the real values -->
+                <tr><th>Established</th><td>27 May 2021</td></tr>
+                <tr><th>Headquarters</th><td>Waldorf, Maryland</td></tr>
+                <!-- Replace the two placeholders below with the real values -->
                 <tr><th>UEI</th><td><span class="tbd">Add UEI</span></td></tr>
                 <tr><th>CAGE Code</th><td><span class="tbd">Add CAGE</span></td></tr>
-                <tr><th>Business Size</th><td>Small Business</td></tr>
-                <tr><th>Socioeconomic</th><td>SDVOSB</td></tr>
-                <tr><th>SAM.gov</th><td>Active registration</td></tr>
-                <tr><th>eVA / eMMA</th><td>Registered vendor</td></tr>
+                <tr><th>Business Size</th><td>Small &mdash; Micro Business (VA)</td></tr>
+                <tr><th>Ownership</th><td>Service-disabled veteran-owned</td></tr>
+                <tr><th>Primary NAICS</th><td>561720 Janitorial Services</td></tr>
                 <tr><th>Contract Types</th><td>FFP, IDIQ, BPA, Task/Purchase Order, T&amp;M</td></tr>
-                <tr><th>Geographic Area</th><td>Virginia &amp; Maryland; CONUS by requirement</td></tr>
-                <tr><th>Phone</th><td><span class="tbd">Add phone</span></td></tr>
-                <tr><th>Email</th><td><span class="tbd">Add email</span></td></tr>
+                <tr><th>Geographic Area</th><td>Virginia &amp; Maryland; others by requirement</td></tr>
               </tbody>
             </table>
           </section>
@@ -307,44 +302,45 @@
           <section class="cs-block">
             <h2>Certifications</h2>
             <ul>
-              <li><strong>SDVOSB</strong> &mdash; Service-Disabled Veteran-Owned Small Business</li>
-              <li><strong>SWaM</strong> &mdash; Small, Women-owned &amp; Minority-owned Business (Virginia)</li>
-              <li><strong>VSBE</strong> &mdash; Veteran-Owned Small Business Enterprise (Maryland)</li>
-              <li><strong>CSB</strong> &mdash; Certified Small Business (Maryland)</li>
+              <li><strong>SDVOSB</strong> &mdash; Service-Disabled Veteran-Owned Small Business (SBA)</li>
+              <li><strong>VA SWaM</strong> &mdash; Small Business &amp; Micro Business; Disabled Veteran-Owned. Cert. 844103, valid 5 Jun 2026 &ndash; 5 Jun 2031</li>
+              <li><strong>MD VSBE</strong> &mdash; Veteran-Owned Small Business Enterprise</li>
+              <li><strong>MD CSB</strong> &mdash; Certified Small Business</li>
+              <li><strong>MD SBR</strong> &mdash; Small Business Reserve Program</li>
+            </ul>
+          </section>
+
+          <section class="cs-block">
+            <h2>Registrations</h2>
+            <ul>
+              <li>SAM.gov &mdash; System for Award Management</li>
+              <li>eVA &mdash; Virginia Procurement System</li>
+              <li>eMMA &mdash; eMaryland Marketplace Advantage</li>
+              <li>Virginia DSBSD</li>
             </ul>
           </section>
 
           <section class="cs-block">
             <h2>Differentiators</h2>
             <ul>
-              <li>Veteran-led leadership with over 15 years of federal service experience.</li>
-              <li>Active prime performance at three Virginia state agency facilities.</li>
-              <li>Rapid-deployment staffing model for clinicians and support personnel.</li>
-              <li>Multiservice capability enabling a single-vendor solution.</li>
-              <li>Licensed CPA / CFO-level financial oversight on the management team.</li>
-              <li>Strong compliance, documentation accuracy, and operational discipline.</li>
+              <li>Prime contractor on multi-site, multi-building government custodial contracts</li>
+              <li>Leadership from federal law enforcement: screening, supervision and documentation discipline</li>
+              <li>Licensed CPA on the executive team &mdash; audit-ready cost records and invoicing</li>
+              <li>Graduate and doctoral training in counseling and I/O psychology</li>
+              <li>Certified federally and in two states &mdash; multiple set-aside pathways</li>
+              <li>Divisions labelled honestly as active, expanding or planned</li>
             </ul>
           </section>
 
           <section class="cs-block">
-            <h2>NAICS Codes</h2>
-            <div class="cs-naics">
-              <p><span>561720</span> Janitorial Services <em>(primary)</em><br>
-                 <span>561740</span> Carpet &amp; Upholstery Cleaning<br>
-                 <span>561790</span> Other Services to Buildings &amp; Dwellings<br>
-                 <span>561210</span> Facilities Support Services<br>
-                 <span>624190</span> Other Individual and Family Services<br>
-                 <span>621330</span> Offices of Mental Health Practitioners<br>
-                 <span>561311</span> Employment Placement &amp; Staffing Services<br>
-                 <span>541611</span> Administrative Management Consulting<br>
-                 <span>541612</span> HR Consulting / Staffing<br>
-                 <span>541618</span> Other Consulting Services<br>
-                 <span>541211</span> Offices of Certified Public Accountants<br>
-                 <span>561110</span> Office Administrative Services<br>
-                 <span>485991</span> Special Needs Transportation<br>
-                 <span>485999</span> Other Transit &amp; Ground Passenger Transp.<br>
-                 <span>238990</span> All Other Specialty Trade Contractors<br>
-                 <span>236220</span> Commercial &amp; Institutional Building Constr.</p>
+            <h2>Contact</h2>
+            <div class="cs-contact">
+              <p><strong>Andrew Robinson</strong><br>Owner &amp; Managing Member</p>
+              <p style="margin-top:0.3rem;">
+                <a href="tel:+13038837315">(303) 883-7315</a><br>
+                <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a><br>
+                <a href="https://www.kredens-destine.org">www.kredens-destine.org</a>
+              </p>
             </div>
           </section>
         </div>
@@ -352,8 +348,8 @@
       </div>
 
       <div class="cs-foot">
-        <span>Kredens Destine LLC &mdash; Multidisciplinary Prime Government Contractor</span>
-        <span>Waldorf, Maryland &middot; SDVOSB &middot; VA SWaM &middot; MD VSBE &amp; CSB</span>
+        <span>Kredens Destine LLC &mdash; Federal &middot; State &middot; Local Government Contractor</span>
+        <span>Waldorf, Maryland &middot; Established 2021</span>
       </div>
 
     </div>
@@ -365,27 +361,33 @@
         <div class="footer-brand">
           <span class="brand-mark">KD</span>
           <span class="footer-name">Kredens Destine LLC</span>
-          <p>A service-disabled veteran-owned company serving government agencies, businesses, and households.</p>
-          <p style="margin-top:0.6rem;">10585 Starfire Lane<br>Waldorf, MD 20603</p>
-          <p class="footer-certs">SDVOSB &middot; VA SWaM &middot; MD VSBE &amp; CSB</p>
+          <p>A service-disabled veteran-owned multidisciplinary government contracting and professional services company.</p>
+          <p style="margin-top:0.7rem;">
+            Waldorf, Maryland<br>
+            <a href="tel:+13038837315">(303) 883-7315</a><br>
+            <a href="mailto:robinsontesfaye@kredens-destine.org">robinsontesfaye@kredens-destine.org</a>
+          </p>
+          <p class="footer-certs">SDVOSB &middot; SWaM &middot; VSBE &middot; CSB &middot; SBR</p>
         </div>
         <div>
-          <h4>Services</h4>
+          <h4>Divisions</h4>
           <ul>
-            <li><a href="services.html#cleaning">Janitorial &amp; Cleaning</a></li>
-            <li><a href="services.html#construction">Construction &amp; Maintenance</a></li>
-            <li><a href="services.html#counseling">Counseling &amp; Behavioral Health</a></li>
+            <li><a href="services.html#janitorial">Janitorial &amp; Custodial</a></li>
+            <li><a href="services.html#facilities">Facilities Management</a></li>
             <li><a href="services.html#transportation">Transportation</a></li>
-            <li><a href="services.html#accounting">Accounting &amp; Business Support</a></li>
+            <li><a href="services.html#construction">Construction &amp; Renovation</a></li>
+            <li><a href="services.html#accounting">Accounting &amp; Financial</a></li>
+            <li><a href="services.html#behavioral">Behavioral Health</a></li>
+            <li><a href="services.html#food">Food Services &amp; Catering</a></li>
+            <li><a href="services.html#residential">Residential Care</a></li>
           </ul>
         </div>
         <div>
           <h4>Government</h4>
           <ul>
-            <li><a href="government.html">Government Contracting</a></li>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="past-performance.html">Past Performance</a></li>
-            <li><a href="contracting.html">Company Data &amp; NAICS</a></li>
+            <li><a href="capabilities.html">Contracting Capabilities</a></li>
+            <li><a href="certifications.html">Certifications &amp; Registrations</a></li>
+            <li><a href="experience.html">Corporate Experience</a></li>
             <li><a href="capability-statement.html">Capability Statement</a></li>
           </ul>
         </div>
@@ -393,16 +395,17 @@
           <h4>Company</h4>
           <ul>
             <li><a href="about.html">About Us</a></li>
-            <li><a href="about.html#leadership">Leadership</a></li>
-            <li><a href="about.html#compliance">Quality &amp; Compliance</a></li>
+            <li><a href="leadership.html">Executive Leadership</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="partnerships.html">Business Partnerships</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
             <li><a href="book.html">Request a Quote</a></li>
-            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Kredens Destine LLC. All rights reserved.</span>
-        <span>SDVOSB &mdash; Government &amp; Commercial Services</span>
+        <span>&copy; <span class="js-year">2026</span> Kredens Destine LLC. All rights reserved. Established 2021.</span>
+        <span>Federal &middot; State &middot; Local Government Contractor</span>
       </div>
     </div>
   </footer>

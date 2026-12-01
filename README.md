@@ -1,139 +1,144 @@
-# Kredens Destine — Website
+# Kredens Destine LLC — Website
 
 Static site for **Kredens Destine LLC**, a service-disabled veteran-owned
-(SDVOSB) company in Waldorf, Maryland.
+multidisciplinary government contracting and professional services company
+established 27 May 2021 and headquartered in Waldorf, Maryland.
 
-The site serves **two audiences**. Private clients — businesses, property
-managers and households — arrive at Services and Request a Quote. Government
-buyers arrive at Government, which hubs the contracting pages. The homepage
-splits the two paths explicitly so neither audience has to wade through the
-other's material.
-
-No build step, no dependencies, no server-side code. Open `index.html` in a browser,
-or deploy the folder to any static host.
+No build step, no dependencies, no server-side code. Open `index.html` in a
+browser, or deploy the folder to any static host.
 
 ## Pages
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — audience split (hire us / award us), five service categories, credibility, how it works |
-| `services.html` | **Private-client catalogue.** Five categories, every service, with per-category quote links |
-| `book.html` | **Quote request form.** Service, location, frequency, contact, details |
-| `government.html` | Government hub — links the four contracting pages, certifications, ways to engage |
-| `about.html` | Company story, mission and vision, leadership, quality/risk/workforce systems, core values |
-| `capabilities.html` | Full scope detail for each of the five divisions, with honest capability status labels |
-| `past-performance.html` | Awarded and performed contracts only (VA DMV Rocky Mount, VA DMV Jonesville, VA DWR Verona) |
-| `contracting.html` | Company data, certifications, NAICS codes and service categories, ways to engage |
-| `capability-statement.html` | Printable one-page capability statement (Print / Save as PDF button) |
-| `contact.html` | Contact details and enquiry form, routed for both audiences |
+| `index.html` | Home — positioning, eight divisions with status, certifications, target clients |
+| `about.html` | About Us — company overview, mission, vision, core values, quality systems, target clients |
+| `leadership.html` | Executive Leadership — Andrew Robinson and Mekdes Robinson, CPA |
+| `services.html` | Services & Business Divisions — all eight divisions in full detail |
+| `capabilities.html` | Government Contracting Capabilities — company data, NAICS by division, engagement routes |
+| `certifications.html` | Certifications & Registrations — federal, Virginia and Maryland, plus procurement systems |
+| `experience.html` | Corporate Experience — **anonymized**, see *Client confidentiality* below |
+| `careers.html` | Careers & Employment — opportunity areas and how to apply |
+| `partnerships.html` | Business Partnerships — primes, subcontractors, suppliers, professional partners |
+| `contact.html` | Contact Us — full contact details and enquiry form |
+| `book.html` | Request a Quote — division-aware service request form |
+| `capability-statement.html` | Printable one-page capability statement (Print / Save as PDF) |
 | `css/styles.css` | All styling |
-| `js/main.js` | Mobile nav, active-link highlighting, scroll reveals, both form handoffs |
+| `js/main.js` | Dropdown nav, current-page highlighting, scroll reveals, both form handoffs |
 | `assets/favicon.svg` | Browser tab icon |
+
+## Client confidentiality — read before editing
+
+**No specific government agency name, facility name, contract number or award
+value appears anywhere on this site.** This is deliberate, per instruction from
+the owner, pending confirmation that publication is permitted under each
+contract.
+
+`experience.html` conveys the contract record through *facility types* and
+*demonstrated capability* instead — public-facing service centers, regional
+offices, maintenance and fleet facilities, libraries and community centers,
+behavioral health facilities, and so on — with a visible notice that specific
+references are released directly to evaluators on request.
+
+The detailed contract portfolio is **not stored in this repository** and must
+not be added to it, including in HTML comments: comments ship to the browser
+and are visible via View Source. Keep that list outside the repo until the
+owner confirms publication is permitted, then add entries to `experience.html`
+with explicit approval per contract.
 
 ## Before you publish — required edits
 
-Placeholders that must be replaced are marked in the HTML with a dashed gold
-`Add ...` chip (CSS class `.tbd`) so they cannot ship unnoticed. Search the
-project for `class="tbd"` to find every one.
+Placeholders are marked in the HTML with a dashed gold `Add …` chip (CSS class
+`.tbd`). Search the project for `class="tbd"` to find every one.
 
-1. **UEI and CAGE code** — `contracting.html` (Company Data table) and
-   `capability-statement.html` (Company Information table). These are the only
-   two hard blockers; everything else on the site is filled in.
-2. **Procurement point of contact** — name, title, direct phone, and email in
-   `contact.html`, `contracting.html`, and `capability-statement.html`.
-3. **Email address** — the site uses `info@kredensdestine.com` as a stand-in.
-   Replace it everywhere, including:
-   - `data-recipient` on the form in `contact.html`
-   - `data-recipient` on the quote form in `book.html`
-   - the visible `mailto:` links in `contact.html`
-4. **Booking phone number** — the "Prefer to Talk?" panel in `book.html`.
-5. **Website URL** — in the capability statement contact block.
+1. **UEI and CAGE code** — `capabilities.html` (Company Data) and
+   `capability-statement.html` (Company Data).
+2. **NAICS reconciliation** — the NAICS table in `capabilities.html` maps to
+   the stated divisions but must be checked against the authoritative code
+   selections on the company's SAM.gov registration.
 
-Once real values are in place, delete the surrounding `<span class="tbd">` wrapper
-so the text renders as normal content.
+Everything else — company name, establishment date, headquarters, phone, email,
+website, certifications, certification number and dates, and both executive
+profiles — is filled in with real data.
 
-## Capability status labels
+Once real values are in place, delete the surrounding `<span class="tbd">`
+wrapper so the text renders as normal content.
 
-The site deliberately distinguishes what is proven from what is being built:
+## Division status labels
 
-- **Core Service Line** — active contract performance with references (janitorial & facility support)
-- **Growing Capability** — operational today, being expanded (behavioral health & human services;
-  transportation; professional & accounting)
-- **Division in Development** — licensing and capacity still being completed (construction & facility maintenance)
+Every division is labelled with where it genuinely stands, on the homepage, the
+services page, the NAICS table and the capability statement:
 
-Laboratory cleaning is listed under janitorial as *in development* and should only be
-moved into performed scope once it has actually been performed.
+- **Active Division** — operating today under current contracts
+  (Janitorial & Custodial; Facilities Management & Support)
+- **Expansion Division** — capability in place and actively being scaled
+  (Transportation; Construction & Renovation; Accounting & Financial)
+- **Planned Division** — in development, pending licensure and personnel
+  (Behavioral Health & Psychology; Food Services & Catering; Residential Care)
 
-## Adding new past performance
+Keep these honest. They are the reason a contracting officer can trust the rest
+of the site, and several pages state explicitly that we do not bid work we are
+not positioned to perform.
 
-`past-performance.html` contains a commented-out `<article class="pp-card">` template.
-Copy it, fill it in, and remove the comment markers — **only after a contract is
-officially awarded**. Pending awards (Lorton, Calvert, and any others under
-evaluation) intentionally do not appear anywhere on the site.
+## Notices that must stay
 
-The same rule applies to the past performance preview cards on `index.html`
-and the Past Performance block in `capability-statement.html`.
+The behavioral health material carries three things that are not decoration:
+
+1. A **crisis notice** (988 / 911) on `services.html#behavioral`, and shown on
+   `book.html` whenever the behavioral health path is selected.
+2. A **do-not-send-clinical-details notice**, because the form hands off to
+   plain email and is not a secure channel for health information.
+3. A statement that **clinical services are delivered through appropriately
+   licensed and credentialed professionals**.
+
+Transportation carries a matching "not an ambulance" notice, and construction
+carries a note that licensed-trade scopes are performed by licensed
+subcontractors under our oversight. Do not remove these when editing copy.
+
+## Navigation
+
+Top level is Home / Services / Government / Company / Contact, plus a "Request
+a Quote" button. Services, Government and Company are dropdowns; `js/main.js`
+lights the parent section while you are on any page inside it.
+
+Hover-to-open is handled in CSS and gated on `(hover: hover) and (pointer:
+fine)`. Doing it in JavaScript as well made a tap on a touch device fire
+`mouseenter` *and* `click`, which opened the menu and immediately closed it.
+
+## Deep links into the quote form
+
+Each division links to `book.html?service=<key>` and the form preselects that
+division on load. Keys: `janitorial`, `facilities`, `transportation`,
+`construction`, `accounting`, `behavioral`, `food`, `residential`, `other`.
+They are set via `data-key` on each radio — keep them in sync if you add a
+division.
 
 ## Capability statement PDF
 
 `capability-statement.html` is styled for both screen and print. The
-**Print / Save as PDF** button opens the browser print dialog; choosing
-"Save as PDF" produces a clean one-page letter-size document with the site
-chrome removed. Regenerate it after updating UEI, CAGE, or contact details.
-
-## Deploying
-
-Any static host works — GitHub Pages, Netlify, Cloudflare Pages, S3, or standard
-web hosting. For GitHub Pages, enable Pages on the branch and root folder; the
-included `.nojekyll` file prevents Jekyll from interfering with asset paths.
-
-## Browser support
-
-Modern evergreen browsers. The layout degrades gracefully: scroll reveal
-animations fall back to always-visible content without `IntersectionObserver`,
-and `prefers-reduced-motion` is respected.
-
-## Source of truth for the capability statement
-
-`capability-statement.html` is derived from the company's Word capability
-statement, updated to reflect current status: certifications active (SDVOSB,
-Virginia SWaM, Maryland VSBE and CSB), SAM.gov/eVA/eMMA registered, and the
-three awarded Virginia contracts listed under past performance.
-
-If the Word document is revised, update this page to match so the two never
-disagree — a contracting officer comparing them will notice.
-
-## Two audiences, one site
-
-**Navigation** is Home / Services / Government / About / Contact, plus a
-"Request a Quote" button. The four contracting pages (`capabilities`,
-`past-performance`, `contracting`, `capability-statement`) have no nav item of
-their own — they hang off `government.html` and the footer. `js/main.js` keeps
-the Government nav item lit while you are on any of them.
-
-**Deep links into the quote form.** Each service category links to
-`book.html?service=<key>`, and the form preselects that category on load. Keys:
-`cleaning`, `construction`, `counseling`, `transportation`, `accounting`,
-`other`. They are set via `data-key` on each radio — keep them in sync if you
-add a category.
-
-## Counseling: notices that must stay
-
-The counseling material carries three things that are not decoration:
-
-1. A **crisis notice** (988 / 911) on `services.html#counseling` and shown on
-   `book.html` whenever the counseling path is selected.
-2. A **do-not-send-clinical-details notice**, because this form hands off to
-   plain email and is not a secure channel for health information.
-3. A statement that **clinical care is delivered by licensed clinicians**.
-
-The transportation section carries a matching "not an ambulance" notice. Do not
-remove these when editing copy.
+**Print / Save as PDF** button opens the browser print dialog; "Save as PDF"
+produces a clean one-page letter-size document with the site chrome removed.
+Re-check the page count after adding content, and regenerate after updating
+UEI, CAGE or contact details.
 
 ## Forms
 
 Neither form posts anywhere — both compose a `mailto:` with the fields filled
-in, so the site needs no backend. If you later want submissions to land in an
-inbox or CRM without opening the visitor's mail app, that requires a form
-service (Formspree, Netlify Forms) or a small backend; the markup is ready for
-either.
+in, so the site needs no backend. A visitor on a device with no mail client
+configured will stall. If you want submissions to land directly in an inbox or
+CRM, that needs a form service (Formspree, Netlify Forms) or a small backend;
+the markup is ready for either.
+
+## Deploying
+
+Any static host works — GitHub Pages, Netlify, Cloudflare Pages, S3, or
+standard web hosting, pointed at `www.kredens-destine.org`. For GitHub Pages,
+enable Pages on the branch and root folder; the included `.nojekyll` file
+prevents Jekyll from interfering with asset paths.
+
+## Browser support
+
+Modern evergreen browsers. The layout degrades gracefully: content is visible
+without JavaScript (the reveal animation is scoped to a `js` class that a head
+script removes again if `main.js` fails to load), and `prefers-reduced-motion`
+is respected.
