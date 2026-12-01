@@ -71,6 +71,8 @@
 
   // --------------------------------------------- current-page highlighting --
   // Pages without a top-level nav item of their own light up their section.
+  // Every division-*.html page belongs to Services, so it is matched by prefix
+  // rather than listed individually — new divisions need no change here.
   var SECTION = {
     "services.html": "services",
     "capabilities.html": "government",
@@ -83,6 +85,7 @@
     "partnerships.html": "company"
   };
   var page = window.location.pathname.split("/").pop() || "index.html";
+  var section = SECTION[page] || (page.indexOf("division-") === 0 ? "services" : null);
 
   Array.prototype.forEach.call(nav ? nav.querySelectorAll("a") : [], function (a) {
     if (a.getAttribute("href") === page) {
@@ -90,9 +93,9 @@
       a.setAttribute("aria-current", "page");
     }
   });
-  if (SECTION[page]) {
-    var btn = nav && nav.querySelector('.sub-toggle[data-section="' + SECTION[page] + '"]');
-    if (btn) { btn.classList.add("active"); }
+  if (section) {
+    var secBtn = nav && nav.querySelector('.sub-toggle[data-section="' + section + '"]');
+    if (secBtn) { secBtn.classList.add("active"); }
   }
 
   // ------------------------------------------------------------- reveal ----

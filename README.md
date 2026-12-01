@@ -14,7 +14,15 @@ browser, or deploy the folder to any static host.
 | `index.html` | Home — positioning, eight divisions with status, certifications, target clients |
 | `about.html` | About Us — company overview, mission, vision, core values, quality systems, target clients |
 | `leadership.html` | Executive Leadership — Andrew Robinson and Mekdes Robinson, CPA |
-| `services.html` | Services & Business Divisions — all eight divisions in full detail |
+| `services.html` | Services & Business Divisions — overview, grouped by status, linking to all eight |
+| `division-janitorial.html` | Janitorial & Custodial Services — **Active** |
+| `division-facilities.html` | Facilities Management & Support — **Active** |
+| `division-transportation.html` | Transportation Services — **Expansion** |
+| `division-construction.html` | Construction & Renovation — **Expansion** |
+| `division-accounting.html` | Accounting & Financial Services — **Expansion** |
+| `division-behavioral.html` | Behavioral Health, Therapy & Psychology — **Planned** |
+| `division-food.html` | Food Services & Catering — **Planned** |
+| `division-residential.html` | Residential Care & Assisted Living — **Planned** |
 | `capabilities.html` | Government Contracting Capabilities — company data, NAICS by division, engagement routes |
 | `certifications.html` | Certifications & Registrations — federal, Virginia and Maryland, plus procurement systems |
 | `experience.html` | Corporate Experience — **anonymized**, see *Client confidentiality* below |
@@ -64,10 +72,52 @@ profiles — is filled in with real data.
 Once real values are in place, delete the surrounding `<span class="tbd">`
 wrapper so the text renders as normal content.
 
+## Division pages — how to expand them
+
+Every division has its own page so its content can grow independently as
+contracts, licenses and personnel are obtained. Each page follows the same
+structure:
+
+1. **Hero** — status, availability, primary NAICS, service area
+2. **Overview** and **Who This Division Serves**
+3. **Services Offered** — the full listing; add entries as capability grows
+4. **Standards & Delivery** — how the division is run
+5. **Development Roadmap** — present on Expansion and Planned divisions only;
+   publishes the sequence of what is being built next
+6. **Division Record** — the three panels that fill over time, below
+7. **NAICS for This Division**
+8. **Previous / next division** pager
+
+### The three Division Record panels
+
+Each division page carries `#division-record` with three panels, and each has
+an HTML comment showing exactly what to add:
+
+- **Licenses & Credentials** — add licenses and certifications as obtained
+  (e.g. a contractor licence number, a food safety permit, clinical licensure)
+- **Key Personnel** — add professional personnel as they join, with role and
+  credential
+- **Contract Performance** — add contracts **only** once the client confirms
+  publication is permitted under that contract. The comment in the markup
+  repeats this restriction.
+
+### Adding a ninth division
+
+1. Add the page as `division-<key>.html`, following an existing one.
+2. Add it to the Services dropdown and the footer in every page's chrome.
+3. Add a card to `services.html` under the right status group and to the
+   homepage division grid.
+4. Add a radio option to the quote form in `book.html` with
+   `data-key="<key>"`.
+
+`js/main.js` lights the Services nav item for any file beginning `division-`,
+so no JavaScript change is needed.
+
 ## Division status labels
 
-Every division is labelled with where it genuinely stands, on the homepage, the
-services page, the NAICS table and the capability statement:
+Every division is labelled with where it genuinely stands — on the homepage,
+the services overview, its own division page, the NAICS table and the
+capability statement:
 
 - **Active Division** — operating today under current contracts
   (Janitorial & Custodial; Facilities Management & Support)

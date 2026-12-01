@@ -1355,3 +1355,105 @@ h3 .status, h2 .status { margin-bottom: 0; margin-left: 0.6rem; vertical-align: 
   .status-key { gap: 0.9rem; }
   .cert-meta { gap: 0.6rem 1.25rem; }
 }
+
+/* ==========================================================================
+   Division pages
+   ========================================================================== */
+
+.div-hero-meta { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; margin-top: 1.5rem; }
+.div-hero-meta div { min-width: 9rem; }
+.div-hero-meta dt {
+  font-size: 0.68rem; letter-spacing: 0.13em; text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55); font-weight: 700;
+}
+.div-hero-meta dd { color: var(--white); font-weight: 600; font-size: 0.97rem; font-variant-numeric: tabular-nums; }
+
+/* Service listing within a division */
+.svc-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.svc-line {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+.svc-line .svc-tick {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--gold-100);
+  border: 1px solid var(--gold-400);
+  color: var(--navy-800);
+  display: grid; place-items: center;
+  font-size: 0.78rem; font-weight: 700;
+}
+.svc-line h3 { font-family: var(--font-body); font-size: 0.97rem; color: var(--navy-800); margin-bottom: 0.2rem; }
+.svc-line p { font-size: 0.87rem; color: var(--ink-600); }
+
+/* Development roadmap — ordered because the sequence is the plan */
+.roadmap { list-style: none; counter-reset: rm; display: grid; gap: 1rem; max-width: 46rem; }
+.roadmap li {
+  position: relative;
+  padding-left: 3.1rem;
+  min-height: 2.2rem;
+}
+.roadmap li::before {
+  counter-increment: rm;
+  content: counter(rm);
+  position: absolute;
+  left: 0; top: 0;
+  width: 2.2rem; height: 2.2rem;
+  border-radius: 50%;
+  background: var(--navy-800);
+  color: var(--gold-400);
+  font-family: var(--font-display);
+  font-weight: 700;
+  display: grid; place-items: center;
+}
+.roadmap strong { display: block; color: var(--navy-800); margin-bottom: 0.1rem; }
+.roadmap p { font-size: 0.92rem; color: var(--ink-600); }
+.section.navy .roadmap li::before { background: var(--gold-500); color: var(--navy-900); }
+.section.navy .roadmap strong { color: var(--gold-400); }
+.section.navy .roadmap p { color: rgba(255, 255, 255, 0.78); }
+
+/* Record panels — the slots that fill as the division grows */
+.record-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.record {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy-700);
+  border-radius: var(--radius);
+  padding: 1.6rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+.record h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.record p { font-size: 0.91rem; color: var(--ink-600); }
+.record ul { list-style: none; display: grid; gap: 0.32rem; margin-top: 0.7rem; }
+.record li { position: relative; padding-left: 1.3rem; font-size: 0.89rem; color: var(--ink-600); }
+.record li::before { content: "\25AA"; position: absolute; left: 0.2rem; color: var(--gold-500); }
+
+/* Previous / next division */
+.div-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.div-pager a {
+  display: block;
+  flex: 1 1 16rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+}
+.div-pager a:hover { border-color: var(--gold-500); }
+.div-pager .pager-label {
+  font-size: 0.68rem; letter-spacing: 0.13em; text-transform: uppercase;
+  color: var(--ink-400); font-weight: 700; display: block; margin-bottom: 0.2rem;
+}
+.div-pager .pager-name { font-family: var(--font-display); font-weight: 700; color: var(--navy-800); font-size: 1.02rem; }
+.div-pager a.next { text-align: right; }
+
+@media (max-width: 960px) {
+  .svc-list { grid-template-columns: 1fr; }
+  .record-grid { grid-template-columns: 1fr; }
+}
