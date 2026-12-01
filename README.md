@@ -11,7 +11,7 @@ browser, or deploy the folder to any static host.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — positioning, eight divisions with status, certifications, target clients |
+| `index.html` | Home — a guided five-step walkthrough, see *Homepage structure* below |
 | `about.html` | About Us — company overview, mission, vision, core values, quality systems, target clients |
 | `leadership.html` | Executive Leadership — Andrew Robinson and Mekdes Robinson, CPA |
 | `services.html` | Services & Business Divisions — overview, grouped by status, linking to all eight |
@@ -71,6 +71,38 @@ profiles — is filled in with real data.
 
 Once real values are in place, delete the surrounding `<span class="tbd">`
 wrapper so the text renders as normal content.
+
+## Homepage structure
+
+The homepage is deliberately sequenced rather than dense. A visitor should be
+able to self-identify and leave for the right page within one screen.
+
+1. **Front door** — one headline, one sentence, two buttons, and a quiet
+   credential line. No card grid above the fold.
+2. **Step 1 — Start here.** Four paths: contracting officer, commercial or
+   residential client, teaming partner, jobseeker. This is the most important
+   block on the site; it answers "what am I here for?" before anything else.
+3. **Step 2 — Who we are.** Eight plain facts in a uniform grid.
+4. **Step 3 — What we do.** The eight divisions as a calm uniform list with
+   status labels, not eight competing cards.
+5. **Step 4 — Why it holds up.** Four standards.
+6. **Step 5 — Next step.** Three routes to making contact.
+
+Keep the step numbering only while the page remains a sequence. If the
+homepage stops being a walkthrough, drop the numbers rather than leaving them
+as decoration.
+
+## Orientation
+
+Every page except the homepage opens with a breadcrumb (`.crumbs`), so a
+visitor arriving from search knows where they are. Division pages read
+Home › Services & Divisions › *division*.
+
+A note on the visual register: the site is styled for the restraint and
+clarity of public-sector sites, but it deliberately does **not** imitate an
+official government site — no `.gov`-style banner, seals or agency branding.
+Kredens Destine is a contractor, not an agency, and implying otherwise would
+be a problem rather than a feature.
 
 ## Division pages — how to expand them
 
