@@ -242,6 +242,34 @@ the markup is ready for either.
 
 ## Deploying
 
+### Live domain
+
+The site is prepared for **GitHub Pages** on `www.kredens-destine.org`:
+
+- `CNAME` holds the custom domain. GitHub Pages reads this file; if you also
+  set a custom domain in **Settings → Pages**, it must match exactly or the
+  two will fight.
+- `.nojekyll` stops Jekyll from processing the folder.
+- `robots.txt` allows everything and points at the sitemap.
+- `sitemap.xml` lists all pages. **Regenerate it when pages are added or
+  removed** — it is a static file and will otherwise go stale.
+
+Remaining steps, which have to happen in GitHub and at your DNS provider:
+
+1. Merge the working branch into `main`.
+2. **Settings → Pages → Source:** Deploy from a branch → `main` → `/ (root)`.
+3. At your DNS provider add a CNAME for `www` pointing to
+   `dame-hub.github.io`, plus four A records on `@` for the bare domain
+   (confirm the current IPs against GitHub's custom-domain documentation).
+4. Tick **Enforce HTTPS** once the certificate has issued.
+
+**Do not touch the MX records.** Website records and mail records are
+different types; adding A and CNAME entries will not affect Google Workspace
+email. Changing nameservers will, unless MX, SPF, DKIM, DMARC and the Google
+verification TXT are recreated at the new provider first.
+
+### Other hosts
+
 Any static host works — GitHub Pages, Netlify, Cloudflare Pages, S3, or
 standard web hosting, pointed at `www.kredens-destine.org`. For GitHub Pages,
 enable Pages on the branch and root folder; the included `.nojekyll` file
